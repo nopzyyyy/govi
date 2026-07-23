@@ -30,8 +30,11 @@ function initTabNavigation() {
             const navBar = document.getElementById('portal-nav-bar');
             if (navBar && navBar.classList.contains('mobile-open')) {
                 navBar.classList.remove('mobile-open');
-                const menuIcon = document.getElementById('menu-icon');
-                if (menuIcon) menuIcon.setAttribute('data-lucide', 'menu');
+                const mobileBtn = document.getElementById('mobile-menu-btn');
+                if (mobileBtn) {
+                    mobileBtn.setAttribute('aria-expanded', 'false');
+                    mobileBtn.innerHTML = '<i data-lucide="menu" id="menu-icon"></i>';
+                }
                 if (window.lucide) lucide.createIcons();
             }
         });
@@ -41,16 +44,13 @@ function initTabNavigation() {
 function initMobileMenu() {
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const navBar = document.getElementById('portal-nav-bar');
-    const menuIcon = document.getElementById('menu-icon');
-
     if (!mobileBtn || !navBar) return;
 
     mobileBtn.addEventListener('click', () => {
         const isOpen = navBar.classList.toggle('mobile-open');
-        if (menuIcon) {
-            menuIcon.setAttribute('data-lucide', isOpen ? 'x' : 'menu');
-            if (window.lucide) lucide.createIcons();
-        }
+        mobileBtn.setAttribute('aria-expanded', String(isOpen));
+        mobileBtn.innerHTML = `<i data-lucide="${isOpen ? 'x' : 'menu'}" id="menu-icon"></i>`;
+        if (window.lucide) lucide.createIcons();
     });
 }
 
