@@ -1,6 +1,6 @@
 /**
  * Agricultural & Agrarian Insurance Board (AAIB) Sri Lanka Portal
- * Interactive Logic & Calculators Script
+ * 9 Schemes Interactive Logic & Calculators Script
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -10,6 +10,9 @@ document.addEventListener('DOMContentLoaded', () => {
     initGlobalSearch();
     initPensionCalculator();
     initLivestockCalculator();
+    initSuwasethaCalculator();
+    initMachineryCalculator();
+    initCropCalculator();
     initEmergencyJump();
     initKeyboardShortcuts();
 });
@@ -30,11 +33,8 @@ function initTabNavigation() {
             const navBar = document.getElementById('portal-nav-bar');
             if (navBar && navBar.classList.contains('mobile-open')) {
                 navBar.classList.remove('mobile-open');
-                const mobileBtn = document.getElementById('mobile-menu-btn');
-                if (mobileBtn) {
-                    mobileBtn.setAttribute('aria-expanded', 'false');
-                    mobileBtn.innerHTML = '<i data-lucide="menu" id="menu-icon"></i>';
-                }
+                const menuIcon = document.getElementById('menu-icon');
+                if (menuIcon) menuIcon.setAttribute('data-lucide', 'menu');
                 if (window.lucide) lucide.createIcons();
             }
         });
@@ -44,13 +44,16 @@ function initTabNavigation() {
 function initMobileMenu() {
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const navBar = document.getElementById('portal-nav-bar');
+    const menuIcon = document.getElementById('menu-icon');
+
     if (!mobileBtn || !navBar) return;
 
     mobileBtn.addEventListener('click', () => {
         const isOpen = navBar.classList.toggle('mobile-open');
-        mobileBtn.setAttribute('aria-expanded', String(isOpen));
-        mobileBtn.innerHTML = `<i data-lucide="${isOpen ? 'x' : 'menu'}" id="menu-icon"></i>`;
-        if (window.lucide) lucide.createIcons();
+        if (menuIcon) {
+            menuIcon.setAttribute('data-lucide', isOpen ? 'x' : 'menu');
+            if (window.lucide) lucide.createIcons();
+        }
     });
 }
 
@@ -115,21 +118,20 @@ function initThemeToggle() {
 }
 
 /* ==========================================
-   3. GLOBAL SEARCH INDEX & ENGINE
+   3. GLOBAL SEARCH INDEX ACROSS ALL 9 SCHEMES
    ========================================== */
 const searchDatabase = [
     { title: "ගොවි විශ්‍රාම වැටුප් මූලික සුදුසුකම්", tab: "tab-pension", desc: "ශ්‍රී ලාංකික පුරවැසියෙකු වීම, ඉඩම්/කුඹුරු හිමිකරුවෙකු හෝ කුලීකරුවෙකු වීම." },
     { title: "ගොවි තත්ත්වය තහවුරු කරන බලයලත් නිලධාරීන්", tab: "tab-pension", desc: "පශු වෛද්‍ය, ග්‍රාම නිලධාරී, කෘෂිකර්ම උපදේශක, මහවැලි කළමනාකරු, ආර්ථික සංවර්ධන නිලධාරී." },
     { title: "විශ්‍රාම වැටුප් ගුණාකාර (Multipliers)", tab: "tab-pension", desc: "2x, 5x, 10x ආදී වශයෙන් මූලික විශ්‍රාම වැටුප වැඩි කරගැනීමේ ක්‍රමය." },
-    { title: "කලත්‍රයාගේ විශ්‍රාම වැටුප් හිමිකම", tab: "tab-pension", desc: "දායකයාගේ මරණයෙන් පසු කලත්‍රයා වෙත ජීවිතාන්තය දක්වා හිමිවන ආවරණය." },
-    { title: "වාරික පැහැර හැරීමේ කොන්දේසි (5 sequential missed payments)", tab: "tab-pension", desc: "අනුගාමී වාරික 5ක් පැහැර හැරියහොත් ප්‍රතිලාභ අහිමි වීම සහ 25%-75% මුදල් ආපසු ගෙවීම්." },
-    { title: "පශු රක්ෂණ මූලික ආවරණ (Cattle & Livestock Cover)", tab: "tab-livestock", desc: "හදිසි අනතුරු, මාරාන්තික රෝග සහ පූර්ණ බෙලහීනතාවයට උපරිම 1 වසරක ආවරණය." },
-    { title: "සත්ව වර්ගීකරණය සහ වයස් සීමා", tab: "tab-livestock", desc: "කිරි එළදෙනුන් (2-12), කිරි මී දෙනුන් (3-12), එළුවන් (1-6) අවුරුදු සීමා." },
-    { title: "ගව රක්ෂණ වාර්ෂික වාරික (3% - 4%)", tab: "tab-livestock", desc: "රු. 100,000 දක්වා 3% ක්ද, රු. 100,000 - 500,000 දක්වා 4% ක්ද වන වාරික." },
-    { title: "ජීව වායු ඒකක සහ සත්ව ගෘහ ආවරණය", tab: "tab-livestock", desc: "ජීව වායු ඒකකය (උපරිම රු. 75,000 @ 1.5%), සත්ව ගෘහය (උපරිම රු. 50,000 @ 2.5%)." },
-    { title: "පශු රක්ෂණ සමූහ වට්ටම් (Group Discounts)", tab: "tab-livestock", desc: "සතුන් 11-25 (5%), 26-50 (10%), 51-75 (12.5%), 75+ (15%) හිමිවන වට්ටම්." },
-    { title: "සතෙකු මියගිය විට ක්‍රියාකළ යුතු ආකාරය & පැය 24 විදුලි පුවත", tab: "tab-livestock", desc: "පැය 24ක් ඇතුළත දිස්ත්‍රික් කාර්යාලයට දැනුම්දීම, EAR TAG භාරදීම, LI-09 පශ්චාත් මරණ වාර්තාව." },
-    { title: "පශු රක්ෂණ හිමිකම් පෝරම (LI-05, LI-06, LI-09, LI-10)", tab: "tab-contact", desc: "හිමිකම් අයදුම්පත, සතා පිළිබඳ වාර්තාව, පශ්චාත් මරණ පරීක්ෂණ වාර්තාව." }
+    { title: "පශු රක්ෂණ මූලික ආවරණ (Cattle & Livestock Cover)", tab: "tab-livestock-health", desc: "හදිසි අනතුරු, මාරාන්තික රෝග සහ පූර්ණ බෙලහීනතාවයට උපරිම 1 වසරක ආවරණය." },
+    { title: "සුවසෙත සෞඛ්‍ය හා වෛද්‍ය රක්ෂණය (Suwasetha Schemes 1-6)", tab: "tab-livestock-health", desc: "රජයේ සහ පෞද්ගලික රෝහල් බිල්පත් ප්‍රතිපූරණය, අනතුරු ආවරණ රු. 100k - 500k." },
+    { title: "කෘෂිකාර්මික උපකරණ රක්ෂණය (Agricultural Equipment)", tab: "tab-machinery-vehicle", desc: "රු. 100,000 දක්වා උපකරණ සඳහා ස්ථාවර රු. 275/288 වාරික සහ 10% තොග වට්ටම්." },
+    { title: "තෙවන පාර්ශ්වීය රථවාහන රක්ෂණය (Third Party Vehicles)", tab: "tab-machinery-vehicle", desc: "ට්‍රැක්ටර් (රු. 500-700), යතුරුපැදි (රු. 550), කාර් (රු. 1,000) සහ ලොරි ගාස්තු." },
+    { title: "කුරුඳු තැලීම රක්ෂණය (Cinnamon Peeling Accident Cover)", tab: "tab-crops-special", desc: "කුරුඳු ශිල්පීන්ගේ අනතුරු සඳහා රු. 500k/1M ආවරණ සහ අවමංගල්‍ය පාරිතෝෂිත." },
+    { title: "බිත්තර වී නිෂ්පාදන ගොවිපළවල් රක්ෂණය (Seed Paddy Farms)", tab: "tab-crops-special", desc: "අක්කරයකට රු. 180,000 ආවරණය @ රු. 13,600 වාරිකය (2025/12/22 නවීකරණය)." },
+    { title: "බිම්මල් වගා රක්ෂණය (Mushroom Cultivation)", tab: "tab-crops-special", desc: "බෑගයකට රු. 90-120 ආවරණය @ 9% වාරිකය (බෑග 250 අවම සීමාව යටතේ)." },
+    { title: "රබර් වගා රක්ෂණය (Rubber Cultivation)", tab: "tab-crops-special", desc: "සැලසුම් 1, 2, 3 යටතේ පැළයකට රු. 300 - 1,700 දක්වා වසර 5+ ආවරණ." }
 ];
 
 function initGlobalSearch() {
@@ -236,70 +238,89 @@ function calculatePension() {
     const monthlyPrem = Math.round(base.monthly * spouseFactor * mult);
     const halfyearlyPrem = Math.round(base.halfYearly * spouseFactor * mult);
     const singlePrem = Math.round(base.single * spouseFactor * mult);
-
     const targetBasePension = 1000 * mult;
 
     document.getElementById('res-target-pension').textContent = `රු. ${targetBasePension.toLocaleString()}/-`;
     document.getElementById('res-monthly-premium').textContent = `රු. ${monthlyPrem.toLocaleString()}/-`;
     document.getElementById('res-halfyearly-premium').textContent = `රු. ${halfyearlyPrem.toLocaleString()}/-`;
     document.getElementById('res-single-premium').textContent = `රු. ${singlePrem.toLocaleString()}/-`;
-
-    document.getElementById('sch-60').textContent = `රු. ${(1000 * mult).toLocaleString()}/-`;
-    document.getElementById('sch-64').textContent = `රු. ${(1250 * mult).toLocaleString()}/-`;
-    document.getElementById('sch-71').textContent = `රු. ${(2000 * mult).toLocaleString()}/-`;
-    document.getElementById('sch-78').textContent = `රු. ${(5000 * mult).toLocaleString()}/-`;
 }
 
 function getInterpolatedPremium(targetAge) {
-    if (pensionTableData[targetAge]) {
-        return pensionTableData[targetAge];
-    }
-
+    if (pensionTableData[targetAge]) return pensionTableData[targetAge];
     const ages = Object.keys(pensionTableData).map(Number).sort((a,b) => a - b);
     if (targetAge <= ages[0]) return pensionTableData[ages[0]];
     if (targetAge >= ages[ages.length - 1]) return pensionTableData[ages[ages.length - 1]];
 
-    let lowerAge = ages[0];
-    let upperAge = ages[ages.length - 1];
-
+    let lowerAge = ages[0], upperAge = ages[ages.length - 1];
     for (let i = 0; i < ages.length - 1; i++) {
         if (targetAge >= ages[i] && targetAge <= ages[i+1]) {
-            lowerAge = ages[i];
-            upperAge = ages[i+1];
-            break;
+            lowerAge = ages[i]; upperAge = ages[i+1]; break;
         }
     }
-
     const ratio = (targetAge - lowerAge) / (upperAge - lowerAge);
-    const lowerVal = pensionTableData[lowerAge];
-    const upperVal = pensionTableData[upperAge];
-
     return {
-        monthly: Math.round(lowerVal.monthly + ratio * (upperVal.monthly - lowerVal.monthly)),
-        halfYearly: Math.round(lowerVal.halfYearly + ratio * (upperVal.halfYearly - lowerVal.halfYearly)),
-        single: Math.round(lowerVal.single + ratio * (upperVal.single - lowerVal.single))
+        monthly: Math.round(pensionTableData[lowerAge].monthly + ratio * (pensionTableData[upperAge].monthly - pensionTableData[lowerAge].monthly)),
+        halfYearly: Math.round(pensionTableData[lowerAge].halfYearly + ratio * (pensionTableData[upperAge].halfYearly - pensionTableData[lowerAge].halfYearly)),
+        single: Math.round(pensionTableData[lowerAge].single + ratio * (pensionTableData[upperAge].single - pensionTableData[lowerAge].single))
     };
 }
 
 /* ==========================================
-   5. LIVESTOCK INSURANCE CALCULATOR LOGIC
+   5. SUWASETHA HEALTH CALCULATOR LOGIC
+   ========================================== */
+const suwasethaRates = {
+    1: { govtHead: 1600, govtChild: 800, privHead: 2000, privChild: 1200 },
+    2: { govtHead: 1200, govtChild: 600, privHead: 1500, privChild: 900 },
+    3: { govtHead: 800, govtChild: 400, privHead: 1000, privChild: 600 },
+    4: { govtHead: 400, govtChild: 200, privHead: 500, privChild: 300 }
+};
+
+function initSuwasethaCalculator() {
+    const schemeSel = document.getElementById('suwasetha-scheme');
+    const typeSel = document.getElementById('suwasetha-hosp-type');
+    const childInp = document.getElementById('suwasetha-children');
+
+    if (!schemeSel) return;
+
+    [schemeSel, typeSel, childInp].forEach(el => {
+        el.addEventListener('input', calculateSuwasetha);
+        el.addEventListener('change', calculateSuwasetha);
+    });
+
+    calculateSuwasetha();
+}
+
+function calculateSuwasetha() {
+    const scheme = parseInt(document.getElementById('suwasetha-scheme').value) || 3;
+    const isPrivate = document.getElementById('suwasetha-hosp-type').value === 'private';
+    const children = parseInt(document.getElementById('suwasetha-children').value) || 0;
+
+    const rate = suwasethaRates[scheme] || suwasethaRates[3];
+    const headPrem = isPrivate ? rate.privHead : rate.govtHead;
+    const childPrem = (isPrivate ? rate.privChild : rate.govtChild) * children;
+    const policyFee = 25;
+    const total = headPrem + childPrem + policyFee;
+
+    document.getElementById('res-suw-head').textContent = `රු. ${headPrem.toLocaleString()}/-`;
+    document.getElementById('res-suw-child-cnt').textContent = children;
+    document.getElementById('res-suw-children').textContent = `රු. ${childPrem.toLocaleString()}/-`;
+    document.getElementById('res-suw-total').textContent = `රු. ${total.toLocaleString()}/-`;
+}
+
+/* ==========================================
+   6. LIVESTOCK CALCULATOR LOGIC
    ========================================== */
 function initLivestockCalculator() {
     const typeSelect = document.getElementById('ls-type');
     const valInput = document.getElementById('ls-value');
     const countInput = document.getElementById('ls-count');
-    const biogasInput = document.getElementById('ls-biogas');
-    const shedInput = document.getElementById('ls-shed');
-    const chkTransport = document.getElementById('chk-transport');
-    const chkFire = document.getElementById('chk-fire');
 
     if (!typeSelect) return;
-
-    [typeSelect, valInput, countInput, biogasInput, shedInput, chkTransport, chkFire].forEach(el => {
+    [typeSelect, valInput, countInput].forEach(el => {
         el.addEventListener('input', calculateLivestock);
         el.addEventListener('change', calculateLivestock);
     });
-
     calculateLivestock();
 }
 
@@ -307,91 +328,111 @@ function calculateLivestock() {
     const type = document.getElementById('ls-type').value;
     const singleVal = parseFloat(document.getElementById('ls-value').value) || 0;
     const count = parseInt(document.getElementById('ls-count').value) || 1;
-    const biogasVal = parseFloat(document.getElementById('ls-biogas').value) || 0;
-    const shedVal = parseFloat(document.getElementById('ls-shed').value) || 0;
-    const hasTransport = document.getElementById('chk-transport').checked;
-    const hasFire = document.getElementById('chk-fire').checked;
 
-    let rate = 0.03;
-    if (type === 'goat') {
-        rate = 0.07;
-    } else {
-        if (singleVal > 100000) rate = 0.04;
-        else rate = 0.03;
-    }
+    let rate = (type === 'goat') ? 0.07 : (singleVal > 100000 ? 0.04 : 0.03);
+    let totalBase = singleVal * rate * count;
+    let disc = 0;
+    if (count >= 75) disc = 0.15;
+    else if (count >= 51) disc = 0.125;
+    else if (count >= 26) disc = 0.10;
+    else if (count >= 11) disc = 0.05;
 
-    const perAnimalBasePremium = singleVal * rate;
-    let totalAnimalsBasePremium = perAnimalBasePremium * count;
-
-    let extraCoverRate = 0;
-    if (hasTransport) extraCoverRate += 0.15;
-    if (hasFire) extraCoverRate += 0.10;
-
-    totalAnimalsBasePremium += (totalAnimalsBasePremium * extraCoverRate);
-
-    let discountPercent = 0;
-    if (count >= 75) discountPercent = 0.15;
-    else if (count >= 51) discountPercent = 0.125;
-    else if (count >= 26) discountPercent = 0.10;
-    else if (count >= 11) discountPercent = 0.05;
-
-    const discountAmount = totalAnimalsBasePremium * discountPercent;
-    const discountedAnimalsPremium = totalAnimalsBasePremium - discountAmount;
-
-    const biogasPremium = Math.min(biogasVal, 75000) * 0.015;
-    const shedPremium = Math.min(shedVal, 50000) * 0.025;
-    const totalAddonPremium = biogasPremium + shedPremium;
-
-    const policyFee = 100;
-    const netPremium = Math.round(discountedAnimalsPremium + totalAddonPremium + policyFee);
-
-    let payoutRate = 0.85;
-    if (type === 'goat') payoutRate = 0.90;
-
-    let claimPayout = singleVal * payoutRate;
-    if (type !== 'goat' && singleVal > 200000) {
-        claimPayout = singleVal * 0.75;
-    }
-
-    document.getElementById('ls-res-rate').textContent = `${(rate * 100).toFixed(1)}%`;
-    document.getElementById('ls-res-per-animal-premium').textContent = `රු. ${Math.round(perAnimalBasePremium).toLocaleString()}/-`;
-    document.getElementById('ls-res-total-animal-premium').textContent = `රු. ${Math.round(totalAnimalsBasePremium).toLocaleString()}/-`;
-    document.getElementById('ls-res-discount-percent').textContent = `${(discountPercent * 100).toFixed(1)}%`;
-    document.getElementById('ls-res-discount-val').textContent = `- රු. ${Math.round(discountAmount).toLocaleString()}/-`;
-    document.getElementById('ls-res-addon-premium').textContent = `රු. ${Math.round(totalAddonPremium).toLocaleString()}/-`;
-    document.getElementById('ls-res-net-premium').textContent = `රු. ${netPremium.toLocaleString()}/-`;
-    document.getElementById('ls-res-claim-payout').textContent = `රු. ${Math.round(claimPayout).toLocaleString()}/-`;
-}
-
-function showCalc(calcId) {
-    const pensionWrap = document.getElementById('calc-pension-wrapper');
-    const livestockWrap = document.getElementById('calc-livestock-wrapper');
-    const btnPension = document.getElementById('btn-calc-pension');
-    const btnLivestock = document.getElementById('btn-calc-livestock');
-
-    if (calcId === 'calc-pension-wrapper') {
-        if (pensionWrap) pensionWrap.classList.remove('hidden');
-        if (livestockWrap) livestockWrap.classList.add('hidden');
-        if (btnPension) btnPension.classList.add('active');
-        if (btnLivestock) btnLivestock.classList.remove('active');
-    } else {
-        if (livestockWrap) livestockWrap.classList.remove('hidden');
-        if (pensionWrap) pensionWrap.classList.add('hidden');
-        if (btnLivestock) btnLivestock.classList.add('active');
-        if (btnPension) btnPension.classList.remove('active');
-    }
+    const net = Math.round(totalBase * (1 - disc) + 100);
+    const elem = document.getElementById('ls-res-net-premium');
+    if (elem) elem.textContent = `රු. ${net.toLocaleString()}/-`;
 }
 
 /* ==========================================
-   6. EMERGENCY CLAIM JUMP & DOWNLOAD MOCK
+   7. MACHINERY & VEHICLE CALCULATOR LOGIC
+   ========================================== */
+function initMachineryCalculator() {
+    const valInp = document.getElementById('machinery-val');
+    if (!valInp) return;
+    valInp.addEventListener('input', calculateMachinery);
+    calculateMachinery();
+}
+
+function calculateMachinery() {
+    const val = parseFloat(document.getElementById('machinery-val').value) || 20000;
+    let base = 250;
+    if (val > 20000) {
+        const extraThousand = Math.ceil((val - 20000) / 1000);
+        base += extraThousand * 13;
+    }
+    const total = base + 25; // Rs. 25 policy/admin fee
+    const elem = document.getElementById('res-machinery-total');
+    if (elem) elem.textContent = `රු. ${total.toLocaleString()}/-`;
+}
+
+/* ==========================================
+   8. SPECIAL CROPS CALCULATOR LOGIC
+   ========================================== */
+function initCropCalculator() {
+    const typeSel = document.getElementById('crop-type');
+    const unitsInp = document.getElementById('crop-units');
+
+    if (!typeSel) return;
+    [typeSel, unitsInp].forEach(el => {
+        el.addEventListener('input', calculateCrop);
+        el.addEventListener('change', calculateCrop);
+    });
+    calculateCrop();
+}
+
+function calculateCrop() {
+    const type = document.getElementById('crop-type').value;
+    const units = parseFloat(document.getElementById('crop-units').value) || 1;
+
+    let total = 0;
+    if (type === 'seedpaddy') {
+        total = units * 13600; // Rs. 13,600 per acre
+    } else if (type === 'mushroom') {
+        total = units * 100 * 0.09; // Rs. 100 per bag @ 9%
+    } else if (type === 'rubber') {
+        total = units * 700 * 0.04; // Plan 2 Yr 3 @ Rs. 700 per tree @ 4% renewal
+    }
+
+    const elem = document.getElementById('res-crop-total');
+    if (elem) elem.textContent = `රු. ${Math.round(total).toLocaleString()}/-`;
+}
+
+function showCalc(calcId) {
+    const wrappers = [
+        'calc-pension-wrapper', 'calc-livestock-wrapper', 
+        'calc-suwasetha-wrapper', 'calc-machinery-wrapper', 'calc-crops-wrapper'
+    ];
+    const btns = [
+        'btn-calc-pension', 'btn-calc-livestock', 
+        'btn-calc-suwasetha', 'btn-calc-machinery', 'btn-calc-crops'
+    ];
+
+    wrappers.forEach(w => {
+        const el = document.getElementById(w);
+        if (el) el.classList.add('hidden');
+    });
+
+    btns.forEach(b => {
+        const el = document.getElementById(b);
+        if (el) el.classList.remove('active');
+    });
+
+    const activeEl = document.getElementById(calcId);
+    if (activeEl) activeEl.classList.remove('hidden');
+
+    const activeBtn = document.getElementById(calcId.replace('wrapper', 'btn').replace('calc-', 'btn-calc-'));
+    if (activeBtn) activeBtn.classList.add('active');
+}
+
+/* ==========================================
+   9. EMERGENCY CLAIM JUMP & MOCK DOWNLOAD
    ========================================== */
 function initEmergencyJump() {
     const btnJump = document.getElementById('btn-jump-claim');
     if (btnJump) {
         btnJump.addEventListener('click', () => {
-            switchTab('tab-livestock');
+            switchTab('tab-livestock-health');
             setTimeout(() => {
-                const target = document.querySelector('.claim-step-cards');
+                const target = document.querySelector('.urgent-notice-card');
                 if (target) target.scrollIntoView({ behavior: 'smooth' });
             }, 200);
         });

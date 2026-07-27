@@ -4,25 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය | ශ්‍රී ලංකා රජයේ නිල පෝර්ටලය</title>
-    <meta name="description" content="කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය යටතේ ක්‍රියාත්මක වන ගොවි විශ්‍රාම වැටුප් යෝජනා ක්‍රමය සහ පශු රක්ෂණ යෝජනා ක්‍රමය පිළිබඳ නිල මාර්ගෝපදේශ සහ සංවාදශීලී සේවාවන්.">
+    <meta name="description" content="කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලයේ නිල සේවා පෝර්ටලය. ගොවි විශ්‍රාම වැටුප්, පශු රක්ෂණ, සුවසෙත, කෘෂිකාර්මික උපකරණ, තෙවන පාර්ශ්වීය රථවාහන, කුරුඳු, බිත්තර වී, බිම්මල් සහ රබර් වගා රක්ෂණ මාර්ගෝපදේශ සහ සංවාදශීලී ගණක යන්ත්‍ර.">
     
-    <!-- Premium Google Fonts: Gemunu Libre Display + Noto Sans Sinhala Body & Inter -->
+    <!-- Google Fonts: Maname Display + Noto Serif Sinhala Body & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Maname&family=Noto+Serif+Sinhala:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
-    <!-- Lucide Icons -->
+    <!-- Lucide Vector Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="logo.png">
 </head>
 <body class="theme-light">
 
-    <!-- Top Official Banner -->
+    <!-- Top Official Government Bar -->
     <div class="gov-top-bar">
         <div class="container top-bar-inner">
             <div class="gov-identity">
-                <span class="flag-icon" aria-hidden="true"><i data-lucide="landmark"></i></span>
+                <i data-lucide="building-2" class="top-gov-icon"></i>
                 <span class="gov-title-text">ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය | කෘෂිකර්ම සහ පශු සම්පත් අමාත්‍යාංශය</span>
             </div>
             <div class="top-bar-right">
@@ -37,12 +38,12 @@
         </div>
     </div>
 
-    <!-- Main Portal Header -->
+    <!-- Main Portal Header with Official Logo -->
     <header class="portal-header">
         <div class="container header-inner">
             <div class="brand-block">
-                <div class="emblem-crest">
-                    <i data-lucide="sprout"></i>
+                <div class="logo-wrapper">
+                    <img src="logo.png" alt="කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය ලාංඡනය" class="portal-logo-img">
                 </div>
                 <div class="brand-text-wrapper">
                     <h1 class="brand-heading">කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය</h1>
@@ -54,16 +55,16 @@
             <div class="header-controls">
                 <div class="header-search-wrap">
                     <i data-lucide="search" class="search-field-icon"></i>
-                    <input type="text" id="global-search" placeholder="සොයන්න..." aria-label="Search portal">
+                    <input type="text" id="global-search" placeholder="යෝජනා ක්‍රම 09 පුරා සොයන්න..." aria-label="Search portal">
                     <span class="kbd-shortcut">Ctrl+K</span>
                 </div>
-                <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="portal-nav-bar">
+                <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Navigation Menu">
                     <i data-lucide="menu" id="menu-icon"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Navigation Tabs Bar -->
+        <!-- Comprehensive Navigation Tabs Bar -->
         <nav class="portal-nav-bar" id="portal-nav-bar">
             <div class="container">
                 <ul class="nav-tab-list" role="tablist">
@@ -74,17 +75,27 @@
                     </li>
                     <li role="presentation">
                         <button class="tab-btn" data-tab="tab-pension" role="tab" id="btn-tab-pension">
-                            <i data-lucide="shield-check"></i> ගොවි විශ්‍රාම වැටුප් යෝජනා ක්‍රමය
+                            <i data-lucide="shield-check"></i> ගොවි විශ්‍රාම වැටුප
                         </button>
                     </li>
                     <li role="presentation">
-                        <button class="tab-btn" data-tab="tab-livestock" role="tab" id="btn-tab-livestock">
-                            <i data-lucide="heart-pulse"></i> පශු රක්ෂණ යෝජනා ක්‍රමය
+                        <button class="tab-btn" data-tab="tab-livestock-health" role="tab" id="btn-tab-livestock-health">
+                            <i data-lucide="heart-pulse"></i> පශු & සුවසෙත රක්ෂණ
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button class="tab-btn" data-tab="tab-machinery-vehicle" role="tab" id="btn-tab-machinery-vehicle">
+                            <i data-lucide="wrench"></i> උපකරණ & රථවාහන
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button class="tab-btn" data-tab="tab-crops-special" role="tab" id="btn-tab-crops-special">
+                            <i data-lucide="sprout"></i> වගා & විශේෂිත රක්ෂණ
                         </button>
                     </li>
                     <li role="presentation">
                         <button class="tab-btn" data-tab="tab-calculators" role="tab" id="btn-tab-calculators">
-                            <i data-lucide="calculator"></i> සංවාදශීලී ගණක යන්ත්‍ර
+                            <i data-lucide="calculator"></i> ගණක යන්ත්‍ර 09
                         </button>
                     </li>
                     <li role="presentation">
@@ -100,43 +111,45 @@
     <!-- Main Content Container -->
     <main class="portal-body container">
 
-        <!-- Urgent Notice Bar for Claims -->
+        <!-- Emergency Claim Alert Banner -->
         <div class="urgent-notice-card">
             <div class="notice-badge">
                 <i data-lucide="bell-ring"></i>
             </div>
             <div class="notice-content">
-                <h3>පශු රක්ෂණ හිමිකම් - හදිසි මරණ දැනුම්දීම</h3>
-                <p>සතෙකු මියගිය පසු <strong>පැය 24ක් ඇතුළත</strong> ඔබේ දිස්ත්‍රික් කෘෂි රක්ෂණ කාර්යාලයට විදුලි පුවතකින් හෝ ක්ෂණික ඇමතුම් <strong>011-2384000</strong> ඔස්සේ දන්වන්න.</p>
+                <h3>හදිසි අනතුරු සහ වගා/පශු හානි දැනුම්දීම්</h3>
+                <p>පශු මරණ සඳහා <strong>පැය 24ක් ඇතුළතද</strong>, වගා හානි සහ උපකරණ හානි සඳහා <strong>දින 3 - 14ක් ඇතුළතද</strong> ඔබේ දිස්ත්‍රික් කෘෂි රක්ෂණ කාර්යාලය හෝ <strong>011-2384000</strong> අමතන්න.</p>
             </div>
-            <button class="notice-action-btn" id="btn-jump-claim">හිමිකම් පියවර බලන්න <i data-lucide="chevron-right"></i></button>
+            <button class="notice-action-btn" id="btn-jump-claim">හිමිකම් පියවර <i data-lucide="chevron-right"></i></button>
         </div>
 
-        <!-- Live Search Overlay Container -->
+        <!-- Global Live Search Overlay Container -->
         <div id="search-results-panel" class="search-panel hidden">
             <div class="search-panel-head">
                 <h4><i data-lucide="search"></i> සෙවුම් ප්‍රතිඵල (<span id="results-count">0</span>)</h4>
-                <button id="close-search-btn" class="close-panel-btn">&times; වසන්න</button>
+                <button id="close-search-btn" class="close-panel-btn"><i data-lucide="x"></i> වසන්න</button>
             </div>
             <div id="search-results-list" class="search-results-stack"></div>
         </div>
 
-        <!-- TAB 1: OVERVIEW -->
+        <!-- ==========================================================================
+             TAB 1: OVERVIEW & ALL 9 SCHEMES GATEWAY
+             ========================================================================== -->
         <section id="tab-overview" class="tab-pane active" role="tabpanel">
             <div class="hero-showcase-card">
                 <div class="hero-text-block">
                     <div class="hero-tag">
-                        <i data-lucide="award"></i> රාජ්‍ය සමාජ ආරක්ෂණය
+                        <i data-lucide="award"></i> රාජ්‍ය සමාජ ආරක්ෂණ ජාලය
                     </div>
-                    <h2 class="hero-title">ශ්‍රී ලාංකේය ගොවි සහ පශු සම්පත් ව්‍යවසායකයන්ගේ අනාගත සුරක්ෂිතතාවය</h2>
-                    <p class="hero-subtitle">කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය මඟින් ක්‍රියාත්මක වන ගොවි විශ්‍රාම වැටුප් සහ පශු රක්ෂණ ක්‍රමවේද හරහා ඔබේ අස්වැන්නට සහ විශ්‍රාමික දිවියට රජයේ පූර්ණ සුරක්ෂිතතාවය.</p>
+                    <h2 class="hero-title">ශ්‍රී ලාංකේය ගොවි, පශු සහ කෘෂි ව්‍යවසායකයන්ගේ පූර්ණ අනාගත සුරක්ෂිතතාවය</h2>
+                    <p class="hero-subtitle">කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය මඟින් ක්‍රියාත්මක කරනු ලබන නිල විශ්‍රාම වැටුප්, සෞඛ්‍ය, පශු, යන්ත්‍රෝපකරණ සහ විශේෂිත වගා රක්ෂණ යෝජනා ක්‍රම 09 හි එකමුතුව.</p>
                     
                     <div class="hero-button-group">
                         <button class="btn btn-hero-gold" onclick="switchTab('tab-pension')">
                             <i data-lucide="shield-check"></i> විශ්‍රාම වැටුපට එක්වන්න
                         </button>
-                        <button class="btn btn-hero-outline" onclick="switchTab('tab-livestock')">
-                            <i data-lucide="heart-pulse"></i> පශු රක්ෂණ ආවරණ
+                        <button class="btn btn-hero-outline" onclick="switchTab('tab-livestock-health')">
+                            <i data-lucide="heart-pulse"></i> පශු & සුවසෙත ආවරණ
                         </button>
                         <button class="btn btn-hero-light" onclick="switchTab('tab-calculators')">
                             <i data-lucide="calculator"></i> ගණක යන්ත්‍රය
@@ -146,79 +159,157 @@
 
                 <div class="hero-stats-column">
                     <div class="stat-pill-card">
-                        <div class="pill-icon green"><i data-lucide="trending-up"></i></div>
+                        <div class="pill-icon green"><i data-lucide="shield-check"></i></div>
+                        <div class="pill-data">
+                            <span class="pill-number">09</span>
+                            <span class="pill-desc">ප්‍රධාන රාජ්‍ය රක්ෂණ ක්‍රම</span>
+                        </div>
+                    </div>
+                    <div class="stat-pill-card">
+                        <div class="pill-icon gold"><i data-lucide="trending-up"></i></div>
                         <div class="pill-data">
                             <span class="pill-number">9%</span>
-                            <span class="pill-desc">ආයෝජන ප්‍රතිලාභ අනුපාතය</span>
+                            <span class="pill-desc">විශ්‍රාම වැටුප් ආයෝජන ප්‍රතිලාභය</span>
                         </div>
                     </div>
                     <div class="stat-pill-card">
-                        <div class="pill-icon gold"><i data-lucide="coins"></i></div>
+                        <div class="pill-icon blue"><i data-lucide="stethoscope"></i></div>
                         <div class="pill-data">
-                            <span class="pill-number">රු. 5,000+</span>
-                            <span class="pill-desc">මාසික වැඩිම විශ්‍රාම වැටුප (ගුණාකාර සහිතව)</span>
-                        </div>
-                    </div>
-                    <div class="stat-pill-card">
-                        <div class="pill-icon blue"><i data-lucide="shield"></i></div>
-                        <div class="pill-data">
-                            <span class="pill-number">85% - 90%</span>
-                            <span class="pill-desc">පශු අලාභහානි වන්දි ගෙවීම්</span>
+                            <span class="pill-number">රු. 500,000</span>
+                            <span class="pill-desc">උපරිම සුවසෙත/අනතුරු ආවරණය</span>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Two Main Schemes Feature Grid -->
-            <div class="main-schemes-grid">
-                <!-- Pension Card -->
-                <div class="portal-card scheme-green-accent">
-                    <div class="card-header-badge green-badge">
-                        <i data-lucide="sprout"></i> විශ්‍රාම වැටුප් යෝජනා ක්‍රමය
+            <!-- 9 Official Schemes Grid -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="layout-grid" class="section-box-icon"></i>
+                    <div>
+                        <h3>මණ්ඩලය මඟින් ක්‍රියාත්මක වන ප්‍රධාන රක්ෂණ යෝජනා ක්‍රම 09</h3>
+                        <p class="sub-desc">ඔබට අදාළ රක්ෂණ ක්ෂේත්‍රය තෝරාගෙන නිල මාර්ගෝපදේශ සහ වාරික ගණනය කිරීම් ලබාගන්න:</p>
                     </div>
-                    <h3 class="card-main-title">ගොවි විශ්‍රාම වැටුප් යෝජනා ක්‍රමය</h3>
-                    <p class="card-body-p">වයස අවුරුදු 60 සපිරුණු පසු ජීවිතාන්තය දක්වා ගෞරවනීය මාසික විශ්‍රාම වැටුපක් සහ කලත්‍රයාගේ සුරක්ෂිතතාවය හිමිවන සමාජ ආරක්ෂණ ක්‍රමය.</p>
-
-                    <ul class="feature-bullets">
-                        <li><i data-lucide="check-circle-2"></i> වයස 18 – 59 අතර සියලු ගොවීන්ට සම්බන්ධ විය හැක.</li>
-                        <li><i data-lucide="check-circle-2"></i> 9% ආයෝජන ප්‍රතිලාභය මත පදනම් වූ දායක මුදල් ක්‍රමය.</li>
-                        <li><i data-lucide="check-circle-2"></i> ගුණාකාර (Multiples - 2x, 5x, 10x) මඟින් විශ්‍රාම වැටුප වැඩි කරගැනීමේ පහසුව.</li>
-                        <li><i data-lucide="check-circle-2"></i> පූර්ණ/අර්ධ අබලතා සහ මරණ පාරිතෝෂිත ආරක්ෂණය.</li>
-                    </ul>
-
-                    <button class="btn btn-card-primary" onclick="switchTab('tab-pension')">
-                        විශ්‍රාම වැටුප් විස්තර බලන්න <i data-lucide="arrow-right"></i>
-                    </button>
                 </div>
 
-                <!-- Livestock Card -->
-                <div class="portal-card scheme-amber-accent">
-                    <div class="card-header-badge amber-badge">
-                        <i data-lucide="heart-handshake"></i> පශු රක්ෂණය
+                <div class="schemes-grid-container">
+                    <!-- Scheme 1: Pension -->
+                    <div class="scheme-grid-card border-green">
+                        <div class="scheme-card-icon-box green-icon-bg">
+                            <i data-lucide="sprout"></i>
+                        </div>
+                        <h4>ගොවි විශ්‍රාම වැටුප</h4>
+                        <p>වයස 18-59 අතර ගොවීන්ට අවුරුදු 60න් පසු ජීවිතාන්තය දක්වා හිමිවන මාසික විශ්‍රාම වැටුප.</p>
+                        <button class="btn btn-sm btn-card-primary" onclick="switchTab('tab-pension')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
                     </div>
-                    <h3 class="card-main-title">පශු රක්ෂණ යෝජනා ක්‍රමය</h3>
-                    <p class="card-body-p">කිරි එළදෙනුන්, මී ගවයන්, එළුවන්, බැටළුවන් මෙන්ම ජීව වායු ඒකක සහ සත්ව ගෘහයන් අනතුරුවලින් හා රෝගවලින් ආරක්ෂා කරන ප්‍රතිව්‍යුහගත රක්ෂණ ක්‍රමය.</p>
 
-                    <ul class="feature-bullets amber-bullets">
-                        <li><i data-lucide="check-circle-2"></i> හදිසි අනතුරු, මාරාන්තික රෝග සහ පූර්ණ බෙලහීනතාවයට ආවරණය.</li>
-                        <li><i data-lucide="check-circle-2"></i> ගවයන් සඳහා 3%-4% සහ එළු/බැටළුවන් සඳහා 7% වාර්ෂික වාරික.</li>
-                        <li><i data-lucide="check-circle-2"></i> ජීව වායු ඒකක (රු. 75,000) සහ සත්ව ගෘහ (රු. 50,000) ආවරණ.</li>
-                        <li><i data-lucide="check-circle-2"></i> සතුන් 11 සිට 75+ දක්වා හිමිවන 5% සිට 15% දක්වා සමූහ වට්ටම්.</li>
-                    </ul>
+                    <!-- Scheme 2: Livestock -->
+                    <div class="scheme-grid-card border-amber">
+                        <div class="scheme-card-icon-box amber-icon-bg">
+                            <i data-lucide="heart-pulse"></i>
+                        </div>
+                        <h4>පශු රක්ෂණය</h4>
+                        <p>කිරි එළදෙනුන්, මී ගවයන්, එළුවන්, ජීව වායු ඒකක (රු. 75k) සහ සත්ව ගෘහ (රු. 50k) ආවරණ.</p>
+                        <button class="btn btn-sm btn-card-amber" onclick="switchTab('tab-livestock-health')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
 
-                    <button class="btn btn-card-amber" onclick="switchTab('tab-livestock')">
-                        පශු රක්ෂණ විස්තර බලන්න <i data-lucide="arrow-right"></i>
-                    </button>
+                    <!-- Scheme 3: Suwasetha -->
+                    <div class="scheme-grid-card border-blue">
+                        <div class="scheme-card-icon-box blue-icon-bg">
+                            <i data-lucide="stethoscope"></i>
+                        </div>
+                        <h4>සුවසෙත රක්ෂණය</h4>
+                        <p>ගොවි පවුල් සඳහා රජයේ සහ පෞද්ගලික රෝහල් බිල්පත් ප්‍රතිපූරණය සහ හදිසි අනතුරු ආවරණ 1-6.</p>
+                        <button class="btn btn-sm btn-card-primary" onclick="switchTab('tab-livestock-health')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 4: Agri Equipment -->
+                    <div class="scheme-grid-card border-emerald">
+                        <div class="scheme-card-icon-box green-icon-bg">
+                            <i data-lucide="wrench"></i>
+                        </div>
+                        <h4>කෘෂිකාර්මික උපකරණ</h4>
+                        <p>රු. 100,000 දක්වා උපකරණ සඳහා ස්ථාවර රු. 275/288 වාරික සහ 10% තොග වට්ටම්.</p>
+                        <button class="btn btn-sm btn-card-primary" onclick="switchTab('tab-machinery-vehicle')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 5: Third-Party Motor -->
+                    <div class="scheme-grid-card border-gold">
+                        <div class="scheme-card-icon-box gold-icon-bg">
+                            <i data-lucide="car"></i>
+                        </div>
+                        <h4>තෙවන පාර්ශ්වීය රථවාහන</h4>
+                        <p>ට්‍රැක්ටර් (රු. 500-700), යතුරුපැදි (රු. 550), කාර් (රු. 1,000) සහ ලොරි සඳහා තෘතීය පාර්ශව ආවරණ.</p>
+                        <button class="btn btn-sm btn-card-amber" onclick="switchTab('tab-machinery-vehicle')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 6: Cinnamon Peeling -->
+                    <div class="scheme-grid-card border-amber">
+                        <div class="scheme-card-icon-box amber-icon-bg">
+                            <i data-lucide="leaf"></i>
+                        </div>
+                        <h4>කුරුඳු තැලීම රක්ෂණය</h4>
+                        <p>කුරුඳු තැලීමේ ශිල්පීන්ගේ අනතුරු සඳහා රු. 50,0000 - 1,000,000 දක්වා වූ වන්දි ආවරණ.</p>
+                        <button class="btn btn-sm btn-card-amber" onclick="switchTab('tab-crops-special')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 7: Seed Paddy -->
+                    <div class="scheme-grid-card border-green">
+                        <div class="scheme-card-icon-box green-icon-bg">
+                            <i data-lucide="wheat"></i>
+                        </div>
+                        <h4>බිත්තර වී නිෂ්පාදන</h4>
+                        <p>අක්කරයකට රු. 180,000 ක ආවරණයක් @ රු. 13,600 වාරිකය (2025/12/22 නවීකරණය).</p>
+                        <button class="btn btn-sm btn-card-primary" onclick="switchTab('tab-crops-special')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 8: Mushroom -->
+                    <div class="scheme-grid-card border-blue">
+                        <div class="scheme-card-icon-box blue-icon-bg">
+                            <i data-lucide="flower-2"></i>
+                        </div>
+                        <h4>බිම්මල් වගා රක්ෂණය</h4>
+                        <p>බෑගයකට රු. 90-120 ආවරණයක් @ 9% වාරිකය (බෑග 250 අවම සීමාව යටතේ).</p>
+                        <button class="btn btn-sm btn-card-primary" onclick="switchTab('tab-crops-special')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <!-- Scheme 9: Rubber -->
+                    <div class="scheme-grid-card border-gold">
+                        <div class="scheme-card-icon-box gold-icon-bg">
+                            <i data-lucide="trees"></i>
+                        </div>
+                        <h4>රබර් වගා රක්ෂණය</h4>
+                        <p>සැලසුම් 1, 2, 3 යටතේ පැළයකට රු. 300 - 1,700 දක්වා වසර 5+ ආවරණ.</p>
+                        <button class="btn btn-sm btn-card-amber" onclick="switchTab('tab-crops-special')">
+                            විස්තර බලන්න <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
                 </div>
             </div>
 
-            <!-- Authorized Officers Directory Highlight -->
+            <!-- Officers Tier Grid -->
             <div class="portal-section-box">
                 <div class="section-box-header">
                     <i data-lucide="user-check" class="section-box-icon"></i>
                     <div>
-                        <h3>ගොවි තත්ත්වය තහවුරු කළ හැකි බලයලත් නිලධාරීන්</h3>
-                        <p class="sub-desc">ඔබේ ගොවි විශ්‍රාම වැටුප් හෝ රක්ෂණ අයදුම්පත සඳහා පහත නිලධාරියෙකුගේ සහතිකය ලබාගත හැක:</p>
+                        <h3>ගොවිජන තත්ත්වය තහවුරු කළ හැකි නිලධාරීන්</h3>
+                        <p class="sub-desc">අයදුම්පත් සහ හානි තක්සේරුවලදී පහත නිලධාරීන්ගේ සහතික කරගැනීම් වලංගු වේ:</p>
                     </div>
                 </div>
 
@@ -228,7 +319,7 @@
                             <i data-lucide="award"></i> කෘෂිකාර්මික නිලධාරීන්
                         </div>
                         <ul class="tier-list">
-                            <li>පශු වෛද්‍ය නිලධාරී</li>
+                            <li>පශු වෛද්‍ය නිලධාරී (VS)</li>
                             <li>ගොවිජන සංවර්ධන ප්‍රාදේශීය නිලධාරී</li>
                             <li>කෘෂිකර්ම උපදේශක (AI)</li>
                             <li>සත්ත්ව සංවර්ධන උපදේශක (LDI)</li>
@@ -237,40 +328,41 @@
 
                     <div class="officer-tier-card">
                         <div class="tier-head blue-head">
-                            <i data-lucide="map-pin"></i> ප්‍රාදේශීය නිලධාරීන්
+                            <i data-lucide="map-pin"></i> ප්‍රාදේශීය රාජ්‍ය නිලධාරීන්
                         </div>
                         <ul class="tier-list">
                             <li>ග්‍රාම නිලධාරී (GN)</li>
                             <li>මහවැලි ඒකක කළමනාකරු</li>
                             <li>ආර්ථික සංවර්ධන නිලධාරී</li>
                             <li>සමාජ සේවා නිලධාරී</li>
-                            <li>ජනපද නිලධාරී</li>
                         </ul>
                     </div>
 
                     <div class="officer-tier-card">
                         <div class="tier-head gold-head">
-                            <i data-lucide="briefcase"></i> විශේෂිත & රාජ්‍ය නිලධාරීන්
+                            <i data-lucide="briefcase"></i> විශේෂිත සංවර්ධන නිලධාරීන්
                         </div>
                         <ul class="tier-list">
                             <li>අපනයන බෝග සංවර්ධන නිලධාරී</li>
                             <li>පොල් සංවර්ධන නිලධාරී</li>
-                            <li>කජු / තල් සංවර්ධන නිලධාරීන්</li>
-                            <li>රාජ්‍ය ආයතනයක විධායක ශ්‍රේණියේ නිලධාරියෙකු</li>
+                            <li>රබර් සංවර්ධන නිලධාරී (RDO)</li>
+                            <li>විධායක ශ්‍රේණියේ රාජ්‍ය නිලධාරියෙකු</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- TAB 2: FARMERS' PENSION SCHEME -->
+        <!-- ==========================================================================
+             TAB 2: FARMERS' PENSION SCHEME
+             ========================================================================== -->
         <section id="tab-pension" class="tab-pane" role="tabpanel">
             <div class="page-title-banner green-banner">
                 <h2><i data-lucide="shield-check"></i> ගොවි විශ්‍රාම වැටුප් යෝජනා ක්‍රමය</h2>
                 <p>කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය යටතේ ක්‍රියාත්මක වන ගොවි මහතුන්ගේ සමාජ ආරක්ෂණ සහ විශ්‍රාම වැටුප් නිල මාර්ගෝපදේශ.</p>
             </div>
 
-            <!-- Eligibility Grid -->
+            <!-- Eligibility & Coverage -->
             <div class="portal-section-box">
                 <div class="section-box-header">
                     <i data-lucide="check-square" class="section-box-icon"></i>
@@ -278,21 +370,21 @@
                 </div>
                 <div class="dual-column-layout">
                     <div class="detail-box green-border">
-                        <h4><i data-lucide="user-check"></i> විශ්‍රාම වැටුපට බඳවා ගැනීමේ මූලික සුදුසුකම්</h4>
+                        <h4><i data-lucide="user-check"></i> බඳවා ගැනීමේ මූලික සුදුසුකම්</h4>
                         <ul class="sinhala-styled-list">
-                            <li><strong>ශ්‍රී ලාංකික පුරවැසිභාවය:</strong> ශ්‍රී ලංකාවේ පුරවැසියෙකු වීම අනිවාර්ය වේ.</li>
-                            <li><strong>ඉඩම් / කුඹුරු හිමිකම:</strong> ඉඩම් හෝ කුඹුරු හිමිකරුවෙකු, බදුකරුවෙකු හෝ අඳ ගොවියෙකු වීම.</li>
-                            <li><strong>නිල තහවුරු කිරීම:</strong> බලයලත් නිලධාරියෙකු විසින් ගොවියෙකු ලෙස තහවුරු කරන ලද තැනැත්තකු වීම.</li>
-                            <li><strong>වයස් සීමාව:</strong> අයදුම් කරන විට ඊළඟ උපන් දිනයට අවුරුදු 18 සිට 59 දක්වා විය යුතුය.</li>
+                            <li><strong>ශ්‍රී ලාංකික పుරවැසිභාවය:</strong> ශ්‍රී ලංකාවේ පුරවැසියෙකු වීම අනිවාර්ය වේ.</li>
+                            <li><strong>ඉඩම්/කුඹුරු හිමිකම:</strong> ඉඩම්/කුඹුරු හිමිකරුවෙකු, බදුකරුවෙකු හෝ අඳ ගොවියෙකු වීම.</li>
+                            <li><strong>නිල තහවුරු කිරීම:</strong> බලයලත් නිලධාරියෙකු විසින් ගොවියෙකු ලෙස තහවුරු කිරීම.</li>
+                            <li><strong>වයස් සීමාව:</strong> අයදුම් කරන විට ඊළඟ උපන් දිනයට අවුරුදු 18 සිට 59 දක්වා.</li>
                         </ul>
                     </div>
 
                     <div class="detail-box green-border">
-                        <h4><i data-lucide="sprout"></i> යෝජනා ක්‍රමයට අදාළ වන වගා සහ සේවා ක්ෂේත්‍ර</h4>
+                        <h4><i data-lucide="sprout"></i> අදාළ වන වගා සහ සේවා ක්ෂේත්‍ර</h4>
                         <ul class="sinhala-styled-list">
                             <li><strong>කුඹුරු සහ ගොඩබෝග:</strong> වී, ධාන්‍ය, කුළුබඩු සහ වැවිලි බෝග වගාකරුවන්.</li>
                             <li><strong>පශු සම්පත්:</strong> පශු සම්පත් පාලනයේ නියුතු වන්නන්.</li>
-                            <li><strong>උද්‍යාන & මත්ස්‍ය:</strong> උද්‍යාන බෝග, මල්, එළවළු, පළතුරු, මිරිදිය හා කරදිය මත්ස්‍ය ගොවීන්.</li>
+                            <li><strong>උද්‍යාන & මත්ස්‍ය:</strong> එළවළු, පළතුරු, මල්, මිරිදිය හා කරදිය මත්ස්‍ය ගොවීන්.</li>
                             <li><strong>කෘෂි සේවකයින්:</strong> කෘෂි හෝ වැවිලි වගා ආශ්‍රිත සේවාවන්හි වේතන ලබන්නන්.</li>
                         </ul>
                     </div>
@@ -304,8 +396,8 @@
                 <div class="section-box-header">
                     <i data-lucide="banknote" class="section-box-icon"></i>
                     <div>
-                        <h3>2. මූලික විශ්‍රාම වැටුප් ව්‍යුහය (වයස අනුව)</h3>
-                        <p class="sub-desc">මෙම විශ්‍රාම වැටුප් ක්‍රමය <strong>9% ක ආයෝජන ප්‍රතිලාභයක්</strong> මත පදනම්ව නිර්මාණය කර ඇත.</p>
+                        <h3>2. මූලික විශ්‍රාම වැටුප් ව්‍යුහය (9% ආයෝජන ප්‍රතිලාභය මත)</h3>
+                        <p class="sub-desc">වයස 60 පිරුණු පසු ජීවිතාන්තය දක්වා හිමිවන මාසික විශ්‍රාම වැටුප් පියවර:</p>
                     </div>
                 </div>
 
@@ -346,8 +438,8 @@
                 <div class="notice-callout gold-callout">
                     <i data-lucide="info"></i>
                     <div>
-                        <strong>ගුණාකාර (Multipliers) පිළිබඳ විශේෂ සටහන:</strong>
-                        <p>දායකයන් හට මෙම මූලික විශ්‍රාම වැටුප් ප්‍රමාණයන්හි ගුණාකාරයන් (උදා: 2 ගුණය, 5 ගුණය, 10 ගුණය ආදී වශයෙන්) ලෙස වැඩි විශ්‍රාම වැටුපක් ඉල්ලුම් කළ හැක. දායක මුදලද ඒ අනුව ගුණ කර ගෙවිය යුතුය.</p>
+                        <strong>ගුණාකාර (Multipliers - 2x, 5x, 10x) පිළිබඳ නිල සටහන:</strong>
+                        <p>දායකයන් හට මෙම මූලික විශ්‍රාම වැටුප් ප්‍රමාණයන්හි ගුණාකාරයන් (උදා: 2 ගුණය, 5 ගුණය, 10 ගුණය) ලෙස වැඩි විශ්‍රාම වැටුපක් ඉල්ලුම් කළ හැක. දායක මුදලද ඒ අනුව ගුණ කර ගෙවිය යුතුය.</p>
                     </div>
                 </div>
             </div>
@@ -358,7 +450,7 @@
                     <i data-lucide="table" class="section-box-icon"></i>
                     <div>
                         <h3>3. දායක මුදල් ගෙවීමේ වගුව (වගු අංක 02 - කලත්‍රයා රහිතව)</h3>
-                        <p class="sub-desc">කලත්‍රයාට විශ්‍රාම වැටුප් ප්‍රතිලාභ නොමැතිව ප්‍රාථමික විශ්‍රාම වැටුප ලබා ගැනීම සඳහා ගෙවිය යුතු වාරික (උදාහරණ වයස් කාණ්ඩ):</p>
+                        <p class="sub-desc">ප්‍රාථමික විශ්‍රාම වැටුප ලබා ගැනීම සඳහා ගෙවිය යුතු වාරික මුදල් (උදාහරණ වයස් කාණ්ඩ):</p>
                     </div>
                 </div>
 
@@ -406,416 +498,531 @@
                         </tbody>
                     </table>
                 </div>
-
-                <!-- Example Comparison Box for Age 18 -->
-                <div class="example-panel">
-                    <h4><i data-lucide="help-circle"></i> උදාහරණය: වයස අවුරුදු 18 ක ගොවියෙකු සඳහා වාරික සසඳා බැලීම</h4>
-                    <p>මූලික විශ්‍රාම වැටුප රු. 1,000/- (අවු. 60 දී) සඳහා ඊළඟ උපන් දිනයට වයස 18ක් වන ගොවියෙකුගේ ගෙවීම්:</p>
-                    
-                    <div class="comparison-grid">
-                        <div class="comp-box">
-                            <span class="comp-badge">කලත්‍රයා නොමැතිව (Spouse Excluded)</span>
-                            <ul>
-                                <li>මාසික දායක මුදල: <strong>රු. 27/-</strong></li>
-                                <li>අර්ධ වාර්ෂික දායක මුදල: <strong>රු. 160/-</strong></li>
-                                <li>එකවර ගෙවන මුදල: <strong>රු. 3,628/-</strong></li>
-                            </ul>
-                        </div>
-                        <div class="comp-box highlight-box">
-                            <span class="comp-badge gold">කලත්‍රයා සහිතව (Spouse Included)</span>
-                            <ul>
-                                <li>මාසික දායක මුදල: <strong>රු. 38/-</strong></li>
-                                <li>අර්ධ වාර්ෂික දායක මුදල: <strong>රු. 227/-</strong></li>
-                                <li>එකවර ගෙවන මුදල: <strong>රු. 5,153/-</strong></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Multiplier Formula Explanation -->
-                <div class="formula-banner">
-                    <h4><i data-lucide="layers"></i> ගුණාකාරයක් (Multiplier) තෝරාගත් විට ගණනය කිරීමේ සරල ක්‍රමය</h4>
-                    <p>ගොවි මහතෙකු මූලික විශ්‍රාම වැටුප මෙන් <strong>5 ගුණයක් (රු. 5,000 ක මාසික විශ්‍රාම වැටුපක්)</strong> බලාපොරොත්තු වන්නේ නම්:</p>
-                    <div class="formula-details">
-                        <ul>
-                            <li><strong>කලත්‍රයා රහිතව:</strong> මාසිකව <code>27 × 5 = රු. 135/-</code> බැගින් ගෙවා අවුරුදු 60 දී මාසිකව රු. 5,000/- ක විශ්‍රාම වැටුපක් ලබාගත හැක.</li>
-                            <li><strong>කලත්‍රයා සහිතව:</strong> මාසිකව <code>38 × 5 = රු. 190/-</code> බැගින් ගෙවිය යුතුය.</li>
-                        </ul>
-                        <p class="footnote">* පළමු වාරිකය සමඟ එක්වරක් පමණක් අය කෙරෙන පරිපාලන ගාස්තුවක් ද එකතු වේ.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Disability & Default Rules -->
-            <div class="dual-column-layout">
-                <div class="portal-section-box">
-                    <div class="section-box-header">
-                        <i data-lucide="shield-alert" class="section-box-icon red-icon"></i>
-                        <h3>4. අබලතා සහ මරණ පාරිතෝෂිත ප්‍රතිලාභ</h3>
-                    </div>
-                    <ul class="sinhala-styled-list">
-                        <li>
-                            <strong>ස්ථිර පූර්ණ / අර්ධ අබලතා:</strong>
-                            <p>හදිසි අනතුරක් හෝ රෝගයක් හේතුවෙන් අත්, පාද, පෙනීම හෝ බෙල්ලෙන් පහළ කොටස සම්පූර්ණයෙන් අප්‍රාණික වුවහොත් වයස් කාණ්ඩ මත පදනම්ව වෛද්‍ය වාර්තා මත පාරිතෝෂිතයක් හිමිවේ.</p>
-                        </li>
-                        <li>
-                            <strong>අවුරුදු 60 ට පෙර මරණය:</strong>
-                            <p>විශ්‍රාම වැටුපට හිමිකම් ලැබීමට පෙර මරණය සිදුවුවහොත් උරුමකරුවන් වෙත වයස් කාණ්ඩ මත පදනම්ව මරණ පාරිතෝෂිතයක් ගෙවනු ලැබේ.</p>
-                        </li>
-                        <li>
-                            <strong>කලත්‍රයාගේ ජීවිතාන්ත හිමිකම:</strong>
-                            <p>කලත්‍රයාට විශ්‍රාම වැටුප් ආවරණයක් ඇත්නම් දායකයාගේ මරණයෙන් පසු කලත්‍රයා වෙත ජීවිතාන්තය දක්වා විශ්‍රාම වැටුප හිමිවේ.</p>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="portal-section-box">
-                    <div class="section-box-header">
-                        <i data-lucide="alert-octagon" class="section-box-icon amber-icon"></i>
-                        <h3>5. වාරික ගෙවීම් පැහැර හැරීම සහ ප්‍රතිවිපාක</h3>
-                    </div>
-                    <ul class="sinhala-styled-list warning-list">
-                        <li><strong>අනුගාමී වාරික 5ක් පැහැර හැරීම:</strong> අනුගාමී වාරික 5ක් පැහැර හැරියහොත් ප්‍රතිලාභ අහිමි වන අතර තවදුරටත් දායක මුදල් භාරගනු නොලැබේ.</li>
-                        <li><strong>ගෙවූ මුදල 25% ට වඩා අඩු නම්:</strong> සහතිකය අවලංගු වන අතර මුදල් ආපසු නොලැබේ.</li>
-                        <li><strong>ගෙවූ මුදල 25% ත් 75% ත් අතර නම්:</strong> පොලියක් සමඟ (වියදම් කපා හැරී) මුදල් ආපසු හිමිවේ.</li>
-                        <li><strong>ගෙවූ මුදල 75% ට වැඩි නම්:</strong> අඩු කළ විශ්‍රාම වැටුපක් ලබා ගැනීමට අවස්ථාව ඇත.</li>
-                    </ul>
-                </div>
             </div>
         </section>
 
-        <!-- TAB 3: LIVESTOCK INSURANCE SCHEME -->
-        <section id="tab-livestock" class="tab-pane" role="tabpanel">
+        <!-- ==========================================================================
+             TAB 3: LIVESTOCK & SUWASETHA HEALTH INSURANCE
+             ========================================================================== -->
+        <section id="tab-livestock-health" class="tab-pane" role="tabpanel">
             <div class="page-title-banner amber-banner">
-                <h2><i data-lucide="heart-pulse"></i> පශු රක්ෂණ යෝජනා ක්‍රමය</h2>
-                <p>කෘෂිකාර්මික සහ ගොවිජන රක්ෂණ මණ්ඩලය යටතේ ක්‍රියාත්මක වන ප්‍රතිව්‍යුහගත පශු සම්පත් රක්ෂණ ක්‍රමවේදය සහ මාර්ගෝපදේශ.</p>
+                <h2><i data-lucide="heart-pulse"></i> පශු රක්ෂණය සහ සුවසෙත වෛද්‍ය/අනතුරු රක්ෂණය</h2>
+                <p>සත්ව සම්පත, ජීව වායු ඒකක මෙන්ම ගොවි පවුල් සඳහා වූ සුවසෙත සෞඛ්‍ය ආවරණ මාර්ගෝපදේශ.</p>
             </div>
 
-            <!-- Prerequisites and Basic Cover -->
+            <!-- SUWASETHA HEALTH INSURANCE SECTION -->
             <div class="portal-section-box">
                 <div class="section-box-header">
-                    <i data-lucide="shield" class="section-box-icon"></i>
-                    <h3>1. මූලික ආවරණ සහ පූර්ව කොන්දේසි</h3>
-                </div>
-
-                <div class="dual-column-layout">
-                    <div class="detail-box green-border">
-                        <h4><i data-lucide="check-circle"></i> ආවරණය වන මූලික හේතු</h4>
-                        <ol class="numbered-sinhala-list">
-                            <li>හදිසි අනතුරු මඟින් සතුන් මියයාම.</li>
-                            <li>මාරාන්තික රෝගවලින් සතුන් මියයාම.</li>
-                            <li>පූර්ණ බෙලහීනතාවයට පත්වීම.</li>
-                        </ol>
-                        <p class="tag-label">* රක්ෂිත කාලය උපරිම වසර 1කට යටත් වේ.</p>
-                    </div>
-
-                    <div class="detail-box amber-border">
-                        <h4><i data-lucide="alert-circle"></i> අනිවාර්ය පූර්ව කොන්දේසි</h4>
-                        <ol class="numbered-sinhala-list">
-                            <li>යෝජිත සතුන් මනා සෞඛ්‍ය තත්වයෙන් හා නිරෝගී විය යුතුය.</li>
-                            <li>රෝග මර්ධනයට අවශ්‍ය බෙහෙත් එන්නත් කර තිබීම අත්‍යවශ්‍ය වේ.</li>
-                            <li>නිදැල්ලේ සිටින (ආරක්ෂිත ක්‍රමයක් නොමැති) සතුන් රක්ෂණය කළ නොහැක.</li>
-                        </ol>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Animals Classification & Age Limits -->
-            <div class="portal-section-box">
-                <div class="section-box-header">
-                    <i data-lucide="list" class="section-box-icon"></i>
+                    <i data-lucide="stethoscope" class="section-box-icon"></i>
                     <div>
-                        <h3>2. රක්ෂණය ලබා ගත හැකි මූලික සත්ව වර්ගීකරණය සහ වයස් සීමා</h3>
-                        <p class="sub-desc">උපරිම වයස් සීමාව අවුරුදු 10 සීමාවට යටත්ව රක්ෂණය කළ යුතුය.</p>
+                        <h3>1. සුවසෙත සෞඛ්‍ය හා වෛද්‍ය රක්ෂණ යෝජනා ක්‍රමය (Schemes 1 - 6)</h3>
+                        <p class="sub-desc">ගොවි පවුල්වල සාමාජිකයන් (ප්‍රධානියා: අවු. 18-60, දරුවන්: අවු. 1-18) සඳහා රෝහල්ගත බිල්පත් ප්‍රතිපූරණ ආවරණය.</p>
+                    </div>
+                </div>
+
+                <div class="table-frame">
+                    <table class="portal-table green-theme-table">
+                        <thead>
+                            <tr>
+                                <th>ආවරණ විස්තරය / යෝජනා ක්‍රමය</th>
+                                <th>ක්‍රමය 01</th>
+                                <th>ක්‍රමය 02</th>
+                                <th>ක්‍රමය 03</th>
+                                <th>ක්‍රමය 04</th>
+                                <th>ක්‍රමය 05</th>
+                                <th>ක්‍රමය 06</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>රජයේ රෝහල් (වාර්ෂික වාරිකය) - ප්‍රධානියා</strong></td>
+                                <td class="table-bold-cell">1,600/-</td>
+                                <td>1,200/-</td>
+                                <td>800/-</td>
+                                <td>400/-</td>
+                                <td>250/-</td>
+                                <td>200/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>රජයේ රෝහල් (වාර්ෂික වාරිකය) - දරුවෙකු</strong></td>
+                                <td class="table-bold-cell">800/-</td>
+                                <td>600/-</td>
+                                <td>400/-</td>
+                                <td>200/-</td>
+                                <td>125/-</td>
+                                <td>100/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>පෞද්ගලික + රජයේ (වාර්ෂික වාරිකය) - ප්‍රධානියා</strong></td>
+                                <td class="table-bold-cell gold-accent">2,000/-</td>
+                                <td>1,500/-</td>
+                                <td>1,000/-</td>
+                                <td>500/-</td>
+                                <td>350/-</td>
+                                <td>300/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>පෞද්ගලික + රජයේ (වාර්ෂික වාරිකය) - දරුවෙකු</strong></td>
+                                <td class="table-bold-cell gold-accent">1,200/-</td>
+                                <td>900/-</td>
+                                <td>600/-</td>
+                                <td>300/-</td>
+                                <td>200/-</td>
+                                <td>175/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>එක් වර්ෂයක් සඳහා උපරිම රෝහල් බිල්පත් ප්‍රතිපූරණය</strong></td>
+                                <td class="table-bold-cell">100,000/-</td>
+                                <td>75,000/-</td>
+                                <td>50,000/-</td>
+                                <td>25,000/-</td>
+                                <td>15,000/-</td>
+                                <td>10,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>එක් අවස්ථාවක් සඳහා උපරිම සීමාව</strong></td>
+                                <td>75,000/-</td>
+                                <td>65,000/-</td>
+                                <td>40,000/-</td>
+                                <td>20,000/-</td>
+                                <td>10,000/-</td>
+                                <td>8,000/-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Suwasetha Accident Tiers -->
+                <div class="detail-box blue-border mt-4">
+                    <h4><i data-lucide="shield-alert"></i> සුවසෙත හදිසි අනතුරු රක්ෂණ ආවරණ (Accident Covers)</h4>
+                    <div class="table-frame">
+                        <table class="portal-table">
+                            <thead>
+                                <tr>
+                                    <th>අනතුරු තත්ත්වය / යෝජනා ක්‍රමය</th>
+                                    <th>යෝජනා ක්‍රමය 01</th>
+                                    <th>යෝජනා ක්‍රමය 02</th>
+                                    <th>යෝජනා ක්‍රමය 03</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>මරණයකදී හිමිවන වන්දිය</strong></td>
+                                    <td class="table-bold-cell">රු. 100,000/-</td>
+                                    <td class="table-bold-cell">රු. 250,000/-</td>
+                                    <td class="table-bold-cell gold-accent">රු. 500,000/-</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>පූර්ණ අසමර්ථතාවයකදී</strong></td>
+                                    <td class="table-bold-cell">රු. 100,000/-</td>
+                                    <td class="table-bold-cell">රු. 250,000/-</td>
+                                    <td class="table-bold-cell gold-accent">රු. 500,000/-</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>තාවකාලික අසමර්ථතාවයකදී (සතිපතා - උපරිම සති 4)</strong></td>
+                                    <td>0.2%</td>
+                                    <td>0.2%</td>
+                                    <td>0.2%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>රෝහල්ගතවීමේදී දිනකට (උපරිම දින 10)</strong></td>
+                                    <td>0.2%</td>
+                                    <td>0.2%</td>
+                                    <td>0.2%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LIVESTOCK INSURANCE SECTION -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="paw-print" class="section-box-icon"></i>
+                    <div>
+                        <h3>2. පශු සම්පත්, ජීව වායු සහ සත්ව ගෘහ රක්ෂණය</h3>
+                        <p class="sub-desc">කිරි එළදෙනුන්, මී ගවයන්, එළුවන් සහ අනුබද්ධ ජීව වායු ඒකක සඳහා වූ රක්ෂණ ක්‍රමය.</p>
                     </div>
                 </div>
 
                 <div class="animal-grid-display">
                     <div class="animal-tile">
-                        <div class="animal-avatar" aria-hidden="true"><i data-lucide="milk"></i></div>
+                        <div class="animal-avatar-icon"><i data-lucide="milk"></i></div>
                         <h4>කිරි එළදෙනුන්</h4>
-                        <span class="age-badge">වයස: අවුරුදු 2 - 12</span>
-                        <p>කිරි ලබාගන්නා සියලුම වර්ගයේ එළදෙනුන්.</p>
+                        <span class="age-badge">වයස: අවු. 2 - 12</span>
+                        <p>3% - 4% වාර්ෂික වාරිකය</p>
                     </div>
 
                     <div class="animal-tile">
-                        <div class="animal-avatar" aria-hidden="true"><i data-lucide="beef"></i></div>
+                        <div class="animal-avatar-icon"><i data-lucide="paw-print"></i></div>
                         <h4>කිරි මී දෙනුන්</h4>
-                        <span class="age-badge">වයස: අවුරුදු 3 - 12</span>
-                        <p>කිරි ලබාගන්නා මී දෙනුන්.</p>
+                        <span class="age-badge">වයස: අවු. 3 - 12</span>
+                        <p>3% - 4% වාර්ෂික වාරිකය</p>
                     </div>
 
                     <div class="animal-tile">
-                        <div class="animal-avatar" aria-hidden="true"><i data-lucide="badge-check"></i></div>
-                        <h4>පට්ටි එළගවයන්</h4>
-                        <span class="age-badge">වයස: අවුරුදු 2 - 08</span>
-                        <p>පජනන කටයුතු සඳහා යොදාගන්නා පට්ටි ගවයින්.</p>
+                        <div class="animal-avatar-icon"><i data-lucide="shield"></i></div>
+                        <h4>පට්ටි ගවයින්</h4>
+                        <span class="age-badge">වයස: අවු. 2 - 08</span>
+                        <p>3% - 4% වාර්ෂික වාරිකය</p>
                     </div>
 
                     <div class="animal-tile">
-                        <div class="animal-avatar" aria-hidden="true"><i data-lucide="shield-check"></i></div>
-                        <h4>පට්ටි මීගවයන්</h4>
-                        <span class="age-badge">වයස: අවුරුදු 2½ - 08</span>
-                        <p>පජනන කටයුතු සඳහා යොදාගන්නා පට්ටි මීගවයින්.</p>
+                        <div class="animal-avatar-icon"><i data-lucide="heart-pulse"></i></div>
+                        <h4>එළුවන් / බැටළුවන්</h4>
+                        <span class="age-badge">වයස: අවු. 1 - 06</span>
+                        <p>7% වාර්ෂික වාරිකය</p>
                     </div>
 
                     <div class="animal-tile">
-                        <div class="animal-avatar" aria-hidden="true"><i data-lucide="paw-print"></i></div>
-                        <h4>එළුවන් සහ බැටළුවන්</h4>
-                        <span class="age-badge">වයස: අවුරුදු 1 - 06</span>
-                        <p>වෙළඳපොළ වටිනාකම මත පදනම් වූ ආවරණය.</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Premium Rate Tables -->
-            <div class="dual-column-layout">
-                <div class="portal-section-box">
-                    <div class="section-box-header">
-                        <i data-lucide="tag" class="section-box-icon"></i>
-                        <h3>3. ගව රක්ෂණ ආවරණ මට්ටම් හා වාර්ෂික වාර මුදල</h3>
-                    </div>
-                    <div class="table-frame">
-                        <table class="portal-table compact-padding">
-                            <thead>
-                                <tr>
-                                    <th>ආවරණ මට්ටම (රු.)</th>
-                                    <th>වයස අවු. 2 සිට 10 දක්වා වාර්ෂික වාරිකය (%)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td>5,000 - 20,000</td><td class="table-bold-cell">3%</td></tr>
-                                <tr><td>20,001 - 30,000</td><td class="table-bold-cell">3%</td></tr>
-                                <tr><td>30,001 - 50,000</td><td class="table-bold-cell">3%</td></tr>
-                                <tr><td>50,001 - 75,000</td><td class="table-bold-cell">3%</td></tr>
-                                <tr><td>75,001 – 100,000</td><td class="table-bold-cell">3%</td></tr>
-                                <tr><td>100,001 - 300,000</td><td class="table-bold-cell gold-accent">4%</td></tr>
-                                <tr><td>300,001 - 500,000</td><td class="table-bold-cell gold-accent">4%</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <div class="portal-section-box">
-                    <div class="section-box-header">
-                        <i data-lucide="tag" class="section-box-icon"></i>
-                        <h3>4. එළුවන් සහ බැටළුවන් සඳහා ආවරණය</h3>
-                    </div>
-                    <p class="sub-desc">රජයේ අනුග්‍රහය ඇති විශේෂ ව්‍යාපෘති, රජයේ ගොවිපළ හා බැංකු ණය යෝජනා ක්‍රම සඳහා ක්‍රියාත්මක වේ.</p>
-                    <div class="table-frame">
-                        <table class="portal-table compact-padding">
-                            <thead>
-                                <tr>
-                                    <th>ආවරණ මට්ටම (රු.)</th>
-                                    <th>වාර්ෂික වාරිකය (%)</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td>3,000 දක්වා</td><td class="table-bold-cell">7%</td></tr>
-                                <tr><td>3,001 - 5,000</td><td class="table-bold-cell">7%</td></tr>
-                                <tr><td>5,001 - 10,000</td><td class="table-bold-cell">7%</td></tr>
-                                <tr><td>10,001 - 12,000</td><td class="table-bold-cell">7%</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Additional Covers & Biogas Unit -->
-            <div class="portal-section-box">
-                <div class="section-box-header">
-                    <i data-lucide="plus-circle" class="section-box-icon"></i>
-                    <h3>5. අතිරේක ආවරණ, ජීව වායු ඒකක සහ සත්ව ගෘහ</h3>
-                </div>
-
-                <div class="tri-column-grid">
-                    <div class="feature-card-box">
-                        <div class="feature-card-icon"><i data-lucide="truck"></i></div>
-                        <h4>ප්‍රවාහන ආවරණය</h4>
-                        <p>කි.මී. 70 සීමාව ඉක්මවා ප්‍රවාහනය කිරීමේදී මූලික වාරිකයෙන් <strong>15% ක අතිරේක වාරිකයක්</strong> යටතේ ආවරණය හිමිවේ.</p>
-                    </div>
-
-                    <div class="feature-card-box">
-                        <div class="feature-card-icon"><i data-lucide="navigation"></i></div>
-                        <h4>බර අදින සතුන්</h4>
-                        <p>සීසෑමට හා බර ඇදීමට ගන්නා මී හා එළගවයන් (අවු. 3 සිට 8 දක්වා) සඳහා <strong>10% ක අතිරේක වාරිකයක්</strong> අය කෙරේ.</p>
-                    </div>
-
-                    <div class="feature-card-box">
-                        <div class="feature-card-icon"><i data-lucide="flame"></i></div>
-                        <h4>ගින්න හා අකුණු</h4>
-                        <p>ගින්න, විදුලි සැර හෝ අකුණු සැර නිසා සිදුවන අනතුරු සඳහා <strong>10% ක අතිරේක වාරිකයක්</strong> යටතේ ආවරණය ලබාගත හැක.</p>
-                    </div>
-                </div>
-
-                <div class="biogas-section-block">
-                    <h4><i data-lucide="home"></i> ජීව වායු ඒකකය සහ සත්ව ගෘහය ආවරණය (බැංකු ණය සඳහා උපරිම වසර 1ක්)</h4>
-                    <div class="table-frame">
-                        <table class="portal-table">
-                            <thead>
-                                <tr>
-                                    <th>ආවරණය වන අයිතමය</th>
-                                    <th>උපරිම සීමාව</th>
-                                    <th>වාර්ෂික වාරිකය</th>
-                                    <th>ආවරණය වන උපද්‍රව</th>
-                                    <th>හිමිකරු දරාගත යුතු ප්‍රමාණය</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td><strong>ජීව වායු ඒකකය</strong></td>
-                                    <td>රු. 75,000/-</td>
-                                    <td>1.5%</td>
-                                    <td rowspan="2">ගංවතුර, කුණාටු, සුළිසුළං, අකුණු, කඳු කඩා වැටීම්, සුනාමි, සොරකම් හා කෝලාහල.</td>
-                                    <td rowspan="2">සෑම හිමිකමකදීම <strong>10%</strong></td>
-                                </tr>
-                                <tr>
-                                    <td><strong>සත්ව ගෘහය</strong></td>
-                                    <td>රු. 50,000/-</td>
-                                    <td>2.5%</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Group Discounts & Policy Renewal Discounts -->
-            <div class="portal-section-box">
-                <div class="section-box-header">
-                    <i data-lucide="percent" class="section-box-icon"></i>
-                    <h3>6. විශේෂ ප්‍රතිලාභ, සමූහ වට්ටම් සහ ඔප්පු අලුත් කිරීමේ වට්ටම්</h3>
-                </div>
-
-                <div class="dual-column-layout">
-                    <div class="detail-box">
-                        <h4><i data-lucide="users"></i> සතුන් සමූහයක් ලෙස රක්ෂණය කිරීමේ වට්ටම්</h4>
-                        <ul class="sinhala-styled-list">
-                            <li><strong>11 - 25 සතුන්:</strong> 5% වට්ටමක්</li>
-                            <li><strong>26 - 50 සතුන්:</strong> 10% වට්ටමක්</li>
-                            <li><strong>51 - 75 සතුන්:</strong> 12.5% වට්ටමක්</li>
-                            <li><strong>75 ට වැඩි සතුන්:</strong> 15% වට්ටමක්</li>
-                        </ul>
-
-                        <h4 class="mt-4"><i data-lucide="trending-down"></i> හිමිකම් ප්‍රවණතාවය මත වට්ටම් (සතුන් 50ට වැඩි නම්)</h4>
-                        <ul class="sinhala-styled-list">
-                            <li>හිමිකම් 25% ට අඩු නම්: <strong>20% වට්ටම</strong></li>
-                            <li>හිමිකම් 25% - 49% නම්: <strong>15% වට්ටම</strong></li>
-                            <li>හිමිකම් 50% - 64% නම්: <strong>10% වට්ටම</strong></li>
-                            <li>හිමිකම් 65% ට වැඩි නම්: වට්ටම් නැත</li>
-                        </ul>
-                    </div>
-
-                    <div class="detail-box">
-                        <h4><i data-lucide="file-check"></i> ඔප්පු ගාස්තු සහ නොඅඩුව අලුත් කිරීමේ වට්ටම්</h4>
-                        <ul class="sinhala-styled-list">
-                            <li><strong>ඔප්පු ගාස්තුව:</strong> සෑම ගව/එළු යෝජනා පත්‍රයකටම රු. 100/- ක් අය කෙරේ. *(ඔප්පුවේ අංකයේ මුලට තිබූ අංක 03 වෙනුවට <strong>'L'</strong> අක්ෂරය යොදාගත යුතුය).*</li>
-                        </ul>
-
-                        <h4 class="mt-4"><i data-lucide="award"></i> ඔප්පුව අලුත් කිරීමේදී හිමිවන වට්ටම් (කිසිදු වන්දි ඉල්ලීමක් ඉදිරිපත් කර නොමැති නම්)</h4>
-                        <div class="discount-pill-wrapper">
-                            <span class="disc-tag">වර්ෂ 1-3: නැත</span>
-                            <span class="disc-tag blue-tag">වර්ෂ 3-4: 10%</span>
-                            <span class="disc-tag blue-tag">වර්ෂ 4-5: 20%</span>
-                            <span class="disc-tag gold-tag">වර්ෂ 5-8: 25%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Claim Procedure & Compensation Payouts -->
-            <div class="portal-section-box">
-                <div class="section-box-header">
-                    <i data-lucide="life-buoy" class="section-box-icon"></i>
-                    <div>
-                        <h3>7. හිමිකම් නිරාකරණය, වන්දි ප්‍රමාණය සහ පියවර</h3>
-                        <p class="sub-desc">සතෙකු මියගිය විට හෝ පූර්ණ බෙලහීනතාවයට පත්වූ විට පිළිපැදිය යුතු නිල පියවර</p>
-                    </div>
-                </div>
-
-                <!-- Emergency Claim Steps -->
-                <div class="claim-step-cards">
-                    <div class="step-card">
-                        <div class="step-badge">1</div>
-                        <h4>පැය 24 ඇතුළත දැනුම්දීම</h4>
-                        <p>සතා මියගිය පසු <strong>පැය 24ක් ඇතුළත</strong> දිස්ත්‍රික් කාර්යාලයට විදුලි පුවතකින් හෝ දුරකථනයෙන් දන්වන්න.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-badge">2</div>
-                        <h4>පශ්චාත් මරණ පරීක්ෂණය</h4>
-                        <p>පශු වෛද්‍යවරයා ලවා පශ්චාත් මරණ පරීක්ෂණය පවත්වා නිරීක්ෂණ වාර්තාව (LI-09) ලබාගන්න.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-badge">3</div>
-                        <h4>කන් ලාංඡනය (EAR TAG) භාරදීම</h4>
-                        <p>සතාගේ කනෙහි ඇති ලාංඡනය (EAR TAG) ඉවත් කර දිස්ත්‍රික් කාර්යාලයට භාර දෙන්න.</p>
-                    </div>
-
-                    <div class="step-card">
-                        <div class="step-badge">4</div>
-                        <h4>ඡායාරූප ලබාදීම</h4>
-                        <p>සතාගේ පැති දෙක පෙනෙන පරිදි සහ නිශ්චිත විස්තර ඇතුළත් ඡායාරූප ලබා දෙන්න.</p>
-                    </div>
-                </div>
-
-                <div class="dual-column-layout mt-4">
-                    <div class="payout-panel">
-                        <h4><i data-lucide="dollar-sign"></i> මරණයකදී හිමිවන වන්දි ප්‍රමාණය</h4>
-                        <ul>
-                            <li><strong>එළු රක්ෂණය:</strong> රක්ෂණ ආවරණයෙන් <strong>90%ක්</strong> හෝ වෙළඳපොළ වටිනාකමින් 90%ක් යන දෙකින් අඩු ප්‍රමාණය.</li>
-                            <li><strong>ගව රක්ෂණය:</strong> රක්ෂණ ආවරණයෙන් <strong>85%ක්</strong> හෝ වෙළඳපොළ වටිනාකමින් 85%ක් යන දෙකින් අඩු ප්‍රමාණය.</li>
-                        </ul>
-                        <p class="warn-note">*(රක්ෂණාවරණය රු. 200,000 ඉක්මවන විට 25%ක් රක්ෂිතයා විසින් දරාගත යුතුය).*</p>
-                    </div>
-
-                    <div class="payout-panel">
-                        <h4><i data-lucide="activity"></i> පූර්ණ බෙලහීනතාවයේදී හිමිවන ගෙවීම</h4>
-                        <p>ස්ථිර ආබාධිත තත්වයකදී වෛද්‍ය තක්සේරුවට අනුව ප්‍රතිශතයක් ගෙවා රක්ෂණ ඔප්පුව අවලංගු කෙරේ:</p>
-                        <div class="incap-scale-list">
-                            <span>වයස 2 සිට 4 දක්වා: <strong>50%</strong></span>
-                            <span>වයස 4 සිට 8 දක්වා: <strong>40%</strong></span>
-                            <span>වයස 8: <strong>30%</strong></span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Exclusions Section -->
-                <div class="exclusions-banner mt-4">
-                    <h4><i data-lucide="slash"></i> වන්දි නොගෙවන අවස්ථා (විශේෂ හැරවීම් / Exclusions)</h4>
-                    <div class="dual-column-layout">
-                        <ul class="cross-marked-list">
-                            <li>රක්ෂණය ලබා දී දින 30ක් තුළ ස්වභාවික රෝගී තත්වයන් නිසා සිදුවන මරණ.</li>
-                            <li>රක්ෂිතයාගේ නොසැලකිලිමත්භාවය හෝ නුපුහුණු ප්‍රතිකාර නිසා සිදුවන හානි.</li>
-                            <li>සොරකම හෝ රහසිගතව සතුන් අලෙවි කිරීම.</li>
-                            <li>මණ්ඩලයේ අනුමැතියකින් තොරව සතුන් ඝාතනය කිරීම.</li>
-                        </ul>
-                        <ul class="cross-marked-list">
-                            <li>කර ඇඹීම, කන් හෝ වලිග කප්පාදු කිරීම වැනි ශල්‍යකර්ම නිසා සිදුවන හානි.</li>
-                            <li>යුද්ධ, කැරලි කෝලාහල, ත්‍රස්තවාදී ක්‍රියා හෝ භූමිකම්පා නිසා වන හානි.</li>
-                            <li>වයස අවුරුදු 10ට වැඩි සතුන් ස්වභාවිකව මරණයට පත්වීම.</li>
-                            <li>රක්ෂණය ගන්නා විට පැවති රෝගී තත්වයන් නිසා සිදුවන මරණ.</li>
-                        </ul>
+                        <div class="animal-avatar-icon"><i data-lucide="home"></i></div>
+                        <h4>ජීව වායු ඒකක</h4>
+                        <span class="age-badge">උපරිම රු. 75,000</span>
+                        <p>1.5% වාර්ෂික වාරිකය</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- TAB 4: CALCULATORS -->
+        <!-- ==========================================================================
+             TAB 4: MACHINERY & THIRD-PARTY VEHICLE COVER
+             ========================================================================== -->
+        <section id="tab-machinery-vehicle" class="tab-pane" role="tabpanel">
+            <div class="page-title-banner blue-banner">
+                <h2><i data-lucide="wrench"></i> කෘෂිකාර්මික උපකරණ සහ තෙවන පාර්ශ්වීය රථවාහන රක්ෂණය</h2>
+                <p>කෘෂි යන්ත්‍රෝපකරණ සහ සියලුම වාහන කාණ්ඩ සඳහා වන රාජ්‍ය තෘතීය පාර්ශවීය රක්ෂණ ගාස්තු ව්‍යුහය.</p>
+            </div>
+
+            <!-- AGRICULTURAL EQUIPMENT SECTION -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="cog" class="section-box-icon"></i>
+                    <div>
+                        <h3>1. කෘෂිකාර්මික උපකරණ රක්ෂණ ක්‍රමය</h3>
+                        <p class="sub-desc">රු. 100,000 දක්වා වටිනාකම් ඇති කෘෂි උපකරණ සඳහා වසර 1ක ආවරණය.</p>
+                    </div>
+                </div>
+
+                <div class="dual-column-layout">
+                    <div class="detail-box green-border">
+                        <h4><i data-lucide="calculator"></i> වාරික ගාස්තු ගණනය කිරීම</h4>
+                        <ul class="sinhala-styled-list">
+                            <li><strong>රු. 20,000/- දක්වා උපකරණ:</strong> ස්ථාවර වාරිකය රු. 250.00 + පරිපාලන/ඔප්පු ගාස්තු රු. 25.00 = <strong>රු. 275.00</strong></li>
+                            <li><strong>රු. 20,000 ඉක්මවන විට:</strong> වැඩිවන සෑම රු. 1,000/- කටම රු. 13.00 බැගින් එකතු වේ (උදා: රු. 21,000 කට රු. 288.00).</li>
+                            <li><strong>ක්ෂය වීම (Depreciation):</strong> මිලදී ගෙන වසර 3කට පසු, 4 වන වසරේ සිට වසරකට 10%ක ක්ෂය වීමක් සලකනු ලැබේ.</li>
+                            <li><strong>සමූහ වට්ටම්:</strong> එකවර උපකරණ 10ක් හෝ ඊට වැඩි ගණනක් රක්ෂණය කිරීමේදී <strong>10% ක වට්ටමක්</strong> හිමිවේ.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box amber-border">
+                        <h4><i data-lucide="shield-check"></i> ආවරණය වන සහ නොවන අවස්ථා</h4>
+                        <ul class="sinhala-styled-list">
+                            <li><strong>ආවරණය වන උපද්‍රව:</strong> ගින්න (පොලිස් වාර්තා සහිතව), කුණාටු, අකුණු, ගංවතුර, කඳු කඩා වැටීම්, සොරකම්.</li>
+                            <li><strong>වන්දි නොගෙවන අවස්ථා:</strong> තමා හෝ සේවකයින් විසින් හිතාමතා කරන හානි, නඩත්තු නොකිරීම, අනුමැතියකින් තොරව වෙනත් අයට පැවරීම.</li>
+                            <li><strong>හානි දැනුම්දීම:</strong> හානිය සිදුවී <strong>දින 14ක් ඇතුළත</strong> දිස්ත්‍රික් සහකාර අධ්‍යක්ෂ වෙත ලිඛිතව දන්වන්න.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- THIRD-PARTY VEHICLE INSURANCE SECTION -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="car" class="section-box-icon"></i>
+                    <div>
+                        <h3>2. තෙවන පාර්ශ්වීය රථවාහන රක්ෂණ වාරික ගාස්තු ලැයිස්තුව</h3>
+                        <p class="sub-desc">මෝටර් රථ, ට්‍රැක්ටර්, ටේලර් සහ ලොරි සඳහා වන නිල වාර්ෂික තෘතීය පාර්ශවීය රක්ෂණ ගාස්තු:</p>
+                    </div>
+                </div>
+
+                <div class="table-frame">
+                    <table class="portal-table compact-padding">
+                        <thead>
+                            <tr>
+                                <th>අංකය</th>
+                                <th>වාහන කාණ්ඩය / විස්තරය</th>
+                                <th>වාර්ෂික තෙවන පාර්ශ්වීය රක්ෂණ වාරිකය (රු.)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>01</td>
+                                <td><strong>යතුරුපැදි (Motorcycles)</strong></td>
+                                <td class="table-bold-cell">රු. 550.00</td>
+                            </tr>
+                            <tr>
+                                <td>02</td>
+                                <td><strong>මෝටර් කාර් (Motor Cars)</strong></td>
+                                <td class="table-bold-cell">රු. 1,000.00</td>
+                            </tr>
+                            <tr>
+                                <td>03</td>
+                                <td><strong>ද්විකාර්ය වාහන (Dual Purpose Vehicles)</strong></td>
+                                <td class="table-bold-cell">රු. 1,000.00</td>
+                            </tr>
+                            <tr>
+                                <td>04</td>
+                                <td><strong>ලොරි (Lorry / Goods Transport)</strong></td>
+                                <td class="table-bold-cell">රු. 1,600.00</td>
+                            </tr>
+                            <tr>
+                                <td>05</td>
+                                <td><strong>ත්‍රිරෝද රථ (Three Wheelers)</strong></td>
+                                <td class="table-bold-cell">රු. 950.00</td>
+                            </tr>
+                            <tr>
+                                <td>06</td>
+                                <td><strong>ට්‍රැක්ටර් - රෝද 04 (4-Wheel Tractors)</strong></td>
+                                <td class="table-bold-cell gold-accent">රු. 700.00</td>
+                            </tr>
+                            <tr>
+                                <td>07</td>
+                                <td><strong>ට්‍රැක්ටර් - රෝද 02 (2-Wheel Tractors)</strong></td>
+                                <td class="table-bold-cell gold-accent">රු. 500.00</td>
+                            </tr>
+                            <tr>
+                                <td>08</td>
+                                <td><strong>ට්‍රැක්ටර් ටේලරය - රෝද 04 (4-Wheel Trailer)</strong></td>
+                                <td class="table-bold-cell gold-accent">රු. 700.00</td>
+                            </tr>
+                            <tr>
+                                <td>09</td>
+                                <td><strong>ට්‍රැක්ටර් ටේලරය - රෝද 02 (2-Wheel Trailer)</strong></td>
+                                <td class="table-bold-cell gold-accent">රු. 500.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             TAB 5: SPECIALIZED CROPS & INDUSTRY INSURANCE
+             ========================================================================== -->
+        <section id="tab-crops-special" class="tab-pane" role="tabpanel">
+            <div class="page-title-banner amber-banner">
+                <h2><i data-lucide="sprout"></i> වගා සහ විශේෂිත කර්මාන්ත රක්ෂණ යෝජනා ක්‍රම</h2>
+                <p>කුරුඳු, බිත්තර වී, බිම්මල් සහ රබර් වගාවන් සඳහා වූ නවතම රක්ෂණ මාර්ගෝපදේශ.</p>
+            </div>
+
+            <!-- CINNAMON PEELING ACCIDENT SCHEME -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="leaf" class="section-box-icon"></i>
+                    <div>
+                        <h3>1. කුරුඳු තැලීමේ කටයුතුවල නිරත ප්‍රජාව සඳහා හදිසි අනතුරු රක්ෂණය</h3>
+                        <p class="sub-desc">කුරුඳු තැලීමේදී සිදුවන අනතුරු, මරණ සහ අක්‍රමස්ථානගතවීම් සඳහා වූ ප්‍රතිලාභ:</p>
+                    </div>
+                </div>
+
+                <div class="table-frame">
+                    <table class="portal-table">
+                        <thead>
+                            <tr>
+                                <th>අනතුරු තත්ත්වය / ප්‍රතිලාභය</th>
+                                <th>යෝජනා ක්‍රමය 01 (රු. 500,000 ආවරණය)</th>
+                                <th>යෝජනා ක්‍රමය 02 (රු. 1,000,000 ආවරණය)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>එක් පුද්ගලයෙකුගේ වාර්ෂික වාරිකය</strong></td>
+                                <td class="table-bold-cell">රු. 2,000/-</td>
+                                <td class="table-bold-cell gold-accent">රු. 4,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>මරණයකදී හෝ පූර්ණ අක්‍රමස්ථානතාවයකදී</strong></td>
+                                <td>රු. 500,000/-</td>
+                                <td>රු. 1,000,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>අවමංගල්‍යය වියදම් පාරිතෝෂිතය</strong></td>
+                                <td>රු. 10,000/-</td>
+                                <td>රු. 20,000/-</td>
+                            </tr>
+                            <tr>
+                                <td><strong>තාවකාලික අක්‍රමස්ථානතාවයකදී (සතිපතා)</strong></td>
+                                <td>0.2% (උපරිම සති 4)</td>
+                                <td>0.2% (උපරිම සති 4)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="notice-callout gold-callout mt-3">
+                    <i data-lucide="percent"></i>
+                    <div>
+                        <strong>කුරුඳු තැලීමේ රක්ෂණයේ සමූහ වට්ටම්:</strong>
+                        <p>සාමාජිකයින් 25 – 100 දක්වා කණ්ඩායම් සඳහා <strong>10% ක වට්ටමක්ද</strong>, සාමාජිකයින් 101 ට වැඩි නම් <strong>15% ක වට්ටමක්ද</strong> හිමිවේ.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEED PADDY FARMS INSURANCE -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="wheat" class="section-box-icon"></i>
+                    <div>
+                        <h3>2. බිත්තර වී නිෂ්පාදන ගොවිපළවල් රක්ෂණය (2025/12/22 නවීකරණය)</h3>
+                        <p class="sub-desc">බිත්තර වී වගාවන් සඳහා අක්කරයකට රු. 180,000 ක උපරිම රක්ෂණ ආවරණයක්.</p>
+                    </div>
+                </div>
+
+                <div class="dual-column-layout">
+                    <div class="detail-box green-border">
+                        <h4><i data-lucide="coins"></i> රක්ෂණ මුදල සහ වාරිකය</h4>
+                        <ul class="sinhala-styled-list">
+                            <li><strong>අක්කර 1 සඳහා උපරිම රක්ෂණ මුදල:</strong> රු. 180,000/=</li>
+                            <li><strong>අක්කර 1 සඳහා වාර්ෂික වාරිකය:</strong> රු. 13,600/=</li>
+                            <li><strong>අවම වගා ඒකකය:</strong> පර්චස් 10 (අඩ අඟල) සිට බලපැවැත්වේ.</li>
+                            <li><strong>ක්‍රියාත්මක අතිරික්තය (Excess):</strong> සෑම වන්දි ගෙවීමකින්ම <strong>15% ක්</strong> රක්ෂිතයා විසින් දරාගත යුතුය.</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box green-border">
+                        <h4><i data-lucide="clock"></i> අවධි අනුව වන්දි ගෙවීමේ පදනම</h4>
+                        <div class="table-frame">
+                            <table class="portal-table compact-padding">
+                                <thead>
+                                    <tr>
+                                        <th>හානි මට්ටම</th>
+                                        <th>දින 15 - 30</th>
+                                        <th>දින 31 - මල් හරින තෙක්</th>
+                                        <th>මල් පිපුණු පසු</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td><strong>පූර්ණ හානි</strong></td><td>40%</td><td>60%</td><td class="table-bold-cell">100%</td></tr>
+                                    <tr><td><strong>අර්ධ හානි</strong></td><td>20%</td><td>30%</td><td>50%</td></tr>
+                                    <tr><td><strong>සුළු හානි</strong></td><td>10%</td><td>15%</td><td>25%</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MUSHROOM CULTIVATION INSURANCE -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="flower-2" class="section-box-icon"></i>
+                    <div>
+                        <h3>3. බිම්මල් වගා රක්ෂණ යෝජනා ක්‍රමය (2025/12/15 නවීකරණය)</h3>
+                        <p class="sub-desc">බිම්මල් බෑගයකට රු. 90 – 120 දක්වා ආවරණයක් (අවම බෑග 250ක් අනිවාර්ය වේ).</p>
+                    </div>
+                </div>
+
+                <div class="dual-column-layout">
+                    <div class="detail-box">
+                        <h4><i data-lucide="check-circle"></i> මූලික කොන්දේසි & වාරික</h4>
+                        <ul class="sinhala-styled-list">
+                            <li><strong>රක්ෂණ වාරිකය:</strong> තෝරාගත් රක්ෂිත මුදලින් <strong>9% කි</strong>.</li>
+                            <li><strong>රක්ෂණ කාලය:</strong> මාස 02 ක කාලයක් (දින 60).</li>
+                            <li><strong>ආවරණය වන අවදානම්:</strong> බිම්මල් වගාවට වැළඳෙන රෝග සහ කෘමී උද්‍රුතු.</li>
+                            <li><strong>ක්‍රියාත්මක අතිරික්තය:</strong> 15% (රජය විසින් වගාව විනාශ කිරීමට නියෝග කලහොත් 25%).</li>
+                        </ul>
+                    </div>
+
+                    <div class="detail-box">
+                        <h4><i data-lucide="bar-chart-3"></i> වර්ධක අවධි අනුව වන්දි ප්‍රතිශත</h4>
+                        <ul class="sinhala-styled-list">
+                            <li><strong>දින 23 සිට 38 දක්වා:</strong> පූර්ණ හානි 60%, අර්ධ 30%, සුළු 15%.</li>
+                            <li><strong>දින 39 සිට 60 දක්වා:</strong> පූර්ණ හානි 100%, අර්ධ 50%, සුළු 25%.</li>
+                            <li><strong>හානි ඇඟවීම:</strong> හානිය සිදුවී <strong>දින 3ක් ඇතුළත</strong> ලිඛිතව දන්වන්න.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RUBBER CULTIVATION INSURANCE -->
+            <div class="portal-section-box">
+                <div class="section-box-header">
+                    <i data-lucide="trees" class="section-box-icon"></i>
+                    <div>
+                        <h3>4. රබර් වගා රක්ෂණ යෝජනා ක්‍රමය</h3>
+                        <p class="sub-desc">කෑගල්ල, කළුතර, රත්නපුර, ගාල්ල, මොණරාගල ආදී රබර් වගා කරන දිස්ත්‍රික්ක සඳහා වන රක්ෂණය.</p>
+                    </div>
+                </div>
+
+                <div class="table-frame">
+                    <table class="portal-table green-theme-table">
+                        <thead>
+                            <tr>
+                                <th>ගසක වයස (අවු.)</th>
+                                <th>සැලසුම 1 (පැළයකට / අක්කරයකට)</th>
+                                <th>සැලසුම 2 (පැළයකට / අක්කරයකට)</th>
+                                <th>සැලසුම 3 (පැළයකට / අක්කරයකට)</th>
+                                <th>අලුත් කිරීමේ වාරිකය (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>වසර 1</strong></td>
+                                <td>රු. 300 / රු. 63,000</td>
+                                <td>රු. 400 / රු. 84,000</td>
+                                <td>රු. 500 / රු. 105,000</td>
+                                <td>5%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>වසර 2</strong></td>
+                                <td>රු. 400 / රු. 84,000</td>
+                                <td>රු. 500 / රු. 105,000</td>
+                                <td>රු. 600 / රු. 126,000</td>
+                                <td>4%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>වසර 3</strong></td>
+                                <td>රු. 600 / රු. 126,000</td>
+                                <td>රු. 700 / රු. 147,000</td>
+                                <td>රු. 800 / රු. 168,000</td>
+                                <td>4%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>වසර 4</strong></td>
+                                <td>රු. 900 / රු. 189,000</td>
+                                <td>රු. 1,000 / රු. 210,000</td>
+                                <td>රු. 1,100 / රු. 231,000</td>
+                                <td>3%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>වසර 5 හෝ වැඩි</strong></td>
+                                <td>රු. 1,500 / රු. 315,000</td>
+                                <td>රු. 1,600 / රු. 336,000</td>
+                                <td class="gold-accent">රු. 1,700 / රු. 357,000</td>
+                                <td>3%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             TAB 6: MULTI-SCHEME INTERACTIVE CALCULATORS
+             ========================================================================== -->
         <section id="tab-calculators" class="tab-pane" role="tabpanel">
             <div class="page-title-banner blue-banner">
                 <h2><i data-lucide="calculator"></i> නිල සංවාදශීලී ගණක යන්ත්‍ර (Calculators)</h2>
-                <p>ඔබට අදාළ වාරික මුදල්, විශ්‍රාම වැටුප් හිමිකම් සහ රක්ෂණ වට්ටම් නිවැරදිව ගණනය කරගන්න.</p>
+                <p>සියලුම රක්ෂණ යෝජනා ක්‍රම සඳහා ගෙවිය යුතු වාරික මුදල් සහ හිමිවන වන්දි නිවැරදිව ගණනය කරගන්න.</p>
             </div>
 
-            <!-- Calculator Selector Buttons -->
+            <!-- Calculator Tab Selector Buttons -->
             <div class="calculator-tab-selector">
                 <button class="calc-tab-btn active" id="btn-calc-pension" onclick="showCalc('calc-pension-wrapper')">
-                    <i data-lucide="sprout"></i> ගොවි විශ්‍රාම වැටුප් ගණකය
+                    <i data-lucide="sprout"></i> විශ්‍රාම වැටුප් ගණකය
                 </button>
                 <button class="calc-tab-btn" id="btn-calc-livestock" onclick="showCalc('calc-livestock-wrapper')">
-                    <i data-lucide="heart-pulse"></i> පශු රක්ෂණ වාරික සහ වන්දි ගණකය
+                    <i data-lucide="paw-print"></i> පශු රක්ෂණ ගණකය
+                </button>
+                <button class="calc-tab-btn" id="btn-calc-suwasetha" onclick="showCalc('calc-suwasetha-wrapper')">
+                    <i data-lucide="stethoscope"></i> සුවසෙත ගණකය
+                </button>
+                <button class="calc-tab-btn" id="btn-calc-machinery" onclick="showCalc('calc-machinery-wrapper')">
+                    <i data-lucide="wrench"></i> උපකරණ/වාහන ගණකය
+                </button>
+                <button class="calc-tab-btn" id="btn-calc-crops" onclick="showCalc('calc-crops-wrapper')">
+                    <i data-lucide="wheat"></i> විශේෂිත වගා ගණකය
                 </button>
             </div>
 
@@ -831,7 +1038,6 @@
                         <div class="field-group">
                             <label for="pension-age">ඊළඟ උපන් දිනයට වයස (අවුරුදු 18 - 55):</label>
                             <input type="number" id="pension-age" min="18" max="55" value="18" class="form-input">
-                            <span class="field-hint">18, 25, 35, 45, 55 නිවැරදි වගුගත අගයන් පදනම් කර ගනී.</span>
                         </div>
 
                         <div class="field-group">
@@ -855,7 +1061,6 @@
 
                     <div class="calc-output-display green-output">
                         <h4><i data-lucide="check-circle"></i> ගණනය කරන ලද දායක මුදල් විස්තරය</h4>
-                        
                         <div class="output-row">
                             <span>තෝරාගත් මූලික මාසික විශ්‍රාම වැටුප (අවු. 60 දී):</span>
                             <strong id="res-target-pension" class="gold-text">රු. 5,000/-</strong>
@@ -872,15 +1077,56 @@
                             <span>එකවර ගෙවන දායක මුදල (Single Premium):</span>
                             <strong id="res-single-premium">රු. 18,140/-</strong>
                         </div>
+                    </div>
+                </div>
+            </div>
 
-                        <div class="timeline-preview-box mt-3">
-                            <h5>අවුරුදු 60 න් පසු හිමිවන මාසික විශ්‍රාම වැටුප් කාලසටහන:</h5>
-                            <ul>
-                                <li>වයස 60 - 63 දී: <strong id="sch-60">රු. 5,000/-</strong>/මාසිකව</li>
-                                <li>වයස 64 - 70 දී: <strong id="sch-64">රු. 6,250/-</strong>/මාසිකව</li>
-                                <li>වයස 71 - 77 දී: <strong id="sch-71">රු. 10,000/-</strong>/මාසිකව</li>
-                                <li>වයස 78 සිට ජීවිතාන්තයට: <strong id="sch-78">රු. 25,000/-</strong>/මාසිකව</li>
-                            </ul>
+            <!-- Suwasetha Calculator Card -->
+            <div id="calc-suwasetha-wrapper" class="calculator-container-box hidden">
+                <div class="calc-header-block blue-header-block">
+                    <h3><i data-lucide="stethoscope"></i> සුවසෙත වෛද්‍ය සහ අනතුරු රක්ෂණ ගණකය</h3>
+                    <p>ඔබේ පවුලේ සාමාජික සංඛ්‍යාව සහ තෝරාගන්නා යෝජනා ක්‍රමය අනුව වාර්ෂික වාරිකය ගණනය කරන්න.</p>
+                </div>
+
+                <div class="calc-dual-grid">
+                    <div class="calc-input-fields">
+                        <div class="field-group">
+                            <label for="suwasetha-scheme">තෝරාගන්නා යෝජනා ක්‍රමය (Scheme Tiers):</label>
+                            <select id="suwasetha-scheme" class="form-input">
+                                <option value="1">යෝජනා ක්‍රමය 01 (උපරිම රෝහල් බිල් රු. 100,000 / අනතුරු රු. 100k)</option>
+                                <option value="2">යෝජනා ක්‍රමය 02 (උපරිම රෝහල් බිල් රු. 75,000 / අනතුරු රු. 250k)</option>
+                                <option value="3" selected>යෝජනා ක්‍රමය 03 (උපරිම රෝහල් බිල් රු. 50,000 / අනතුරු රු. 500k)</option>
+                                <option value="4">යෝජනා ක්‍රමය 04 (උපරිම රෝහල් බිල් රු. 25,000)</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suwasetha-hosp-type">රෝහල් ආවරණ වර්ගය:</label>
+                            <select id="suwasetha-hosp-type" class="form-input">
+                                <option value="govt">රජයේ රෝහල් පමණි (Government Hospitals Only)</option>
+                                <option value="private" selected>පෞද්ගලික සහ රජයේ රෝහල් (Private & Govt Hospitals)</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="suwasetha-children">දරුවන් සංඛ්‍යාව (වයස අවු. 1-18):</label>
+                            <input type="number" id="suwasetha-children" min="0" max="10" value="2" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="calc-output-display blue-output">
+                        <h4><i data-lucide="check-circle"></i> සුවසෙත ගණනය කරන ලද වාර්ෂික වාරිකය</h4>
+                        <div class="output-row">
+                            <span>ප්‍රධානියා සඳහා වන වාරිකය:</span>
+                            <strong id="res-suw-head">රු. 1,000/-</strong>
+                        </div>
+                        <div class="output-row">
+                            <span>දරුවන් සඳහා වන වාරිකය (<span id="res-suw-child-cnt">2</span>):</span>
+                            <strong id="res-suw-children">රු. 1,200/-</strong>
+                        </div>
+                        <div class="output-row grand-total-row">
+                            <span>මුළු වාර්ෂික වාරිකය (+ රු. 25 ඔප්පු ගාස්තුව):</span>
+                            <strong id="res-suw-total" class="gold-text">රු. 2,225/-</strong>
                         </div>
                     </div>
                 </div>
@@ -889,143 +1135,148 @@
             <!-- Livestock Calculator Card -->
             <div id="calc-livestock-wrapper" class="calculator-container-box hidden">
                 <div class="calc-header-block amber-header-block">
-                    <h3><i data-lucide="calculator"></i> පශු රක්ෂණ වාරික සහ වන්දි ගණකය</h3>
-                    <p>සත්ව වර්ගය, වටිනාකම, සතුන් ගණන සහ අතිරේක ආවරණ ඇතුළත් කර ශුද්ධ වාරිකය සොයාගන්න.</p>
+                    <h3><i data-lucide="paw-print"></i> පශු රක්ෂණ වාරික සහ වන්දි ගණකය</h3>
+                    <p>සත්ව වර්ගය, වටිනාකම, සතුන් ගණන සහ අතිරේක ආවරණ ඇතුළත් කරන්න.</p>
                 </div>
-
                 <div class="calc-dual-grid">
                     <div class="calc-input-fields">
                         <div class="field-group">
                             <label for="ls-type">සත්ව වර්ගය:</label>
                             <select id="ls-type" class="form-input">
                                 <option value="cattle">කිරි එළදෙනුන් / පට්ටි එළගවයන් (3% - 4% වාරික)</option>
-                                <option value="buffalo">කිරි මී දෙනුන් / පට්ටි මීගවයන් (3% - 4% වාරික)</option>
                                 <option value="goat">එළුවන් / බැටළුවන් (7% වාරික)</option>
                             </select>
                         </div>
-
                         <div class="field-group">
                             <label for="ls-value">එක් සතෙකුගේ වෙළඳපොළ වටිනාකම (රු.):</label>
                             <input type="number" id="ls-value" min="1000" max="500000" value="80000" step="5000" class="form-input">
                         </div>
-
                         <div class="field-group">
-                            <label for="ls-count">සතුන් සංඛ්‍යාව (සමූහ වට්ටම් සඳහා):</label>
+                            <label for="ls-count">සතුන් සංඛ්‍යාව:</label>
                             <input type="number" id="ls-count" min="1" max="500" value="15" class="form-input">
-                            <span class="field-hint">11-25 (5%), 26-50 (10%), 51-75 (12.5%), 75+ (15%) වට්ටම්</span>
-                        </div>
-
-                        <div class="field-group">
-                            <label for="ls-biogas">ජීව වායු ඒකකය එකතු කරන්න (රු. 75,000 දක්වා @ 1.5%):</label>
-                            <input type="number" id="ls-biogas" min="0" max="75000" value="0" step="5000" class="form-input">
-                        </div>
-
-                        <div class="field-group">
-                            <label for="ls-shed">සත්ව ගෘහය එකතු කරන්න (රු. 50,000 දක්වා @ 2.5%):</label>
-                            <input type="number" id="ls-shed" min="0" max="50000" value="0" step="5000" class="form-input">
-                        </div>
-
-                        <div class="field-group checkboxes">
-                            <label class="custom-checkbox-label">
-                                <input type="checkbox" id="chk-transport"> කි.මී. 70 ට වැඩි ප්‍රවාහනය (+15% අතිරේක වාරිකය)
-                            </label>
-                            <label class="custom-checkbox-label">
-                                <input type="checkbox" id="chk-fire"> ගින්න සහ අකුණු ආවරණය (+10% අතිරේක වාරිකය)
-                            </label>
                         </div>
                     </div>
-
                     <div class="calc-output-display amber-output">
-                        <h4><i data-lucide="check-circle"></i> ගණනය කරන ලද පශු රක්ෂණ වාරිකය</h4>
-                        
-                        <div class="output-row">
-                            <span>තෝරාගත් සත්ව වර්ගයේ වාරික අනුපාතය:</span>
-                            <strong id="ls-res-rate">3%</strong>
-                        </div>
-                        <div class="output-row">
-                            <span>එක් සතෙකුගේ මූලික වාර්ෂික වාරිකය:</span>
-                            <strong id="ls-res-per-animal-premium">රු. 2,400/-</strong>
-                        </div>
-                        <div class="output-row">
-                            <span>මුළු සතුන්ගේ මූලික වාරිකය:</span>
-                            <strong id="ls-res-total-animal-premium">රු. 36,000/-</strong>
-                        </div>
-                        <div class="output-row">
-                            <span>හිමිවන සමූහ වට්ටම (<span id="ls-res-discount-percent">5%</span>):</span>
-                            <strong id="ls-res-discount-val" class="green-text">- රු. 1,800/-</strong>
-                        </div>
-                        <div class="output-row">
-                            <span>ජීව වායු + සත්ව ගෘහ වාරික:</span>
-                            <strong id="ls-res-addon-premium">රු. 0/-</strong>
-                        </div>
+                        <h4><i data-lucide="check-circle"></i> පශු රක්ෂණ වාරිකය</h4>
                         <div class="output-row grand-total-row">
-                            <span>ගෙවිය යුතු ශුද්ධ වාර්ෂික වාරිකය (+ රු. 100 ඔප්පු ගාස්තුව):</span>
+                            <span>ශුද්ධ වාර්ෂික වාරිකය (+ රු. 100 ඔප්පු ගාස්තුව):</span>
                             <strong id="ls-res-net-premium" class="gold-text">රු. 34,300/-</strong>
                         </div>
+                    </div>
+                </div>
+            </div>
 
-                        <div class="timeline-preview-box mt-3">
-                            <h5>මරණයකදී හිමිවන උපරිම වන්දි ප්‍රමාණය:</h5>
-                            <p>එක් සතෙකු සඳහා හිමිවන වන්දිය (85%/90%): <strong id="ls-res-claim-payout" class="gold-text">රු. 68,000/-</strong></p>
+            <!-- Machinery & Vehicle Calculator Card -->
+            <div id="calc-machinery-wrapper" class="calculator-container-box hidden">
+                <div class="calc-header-block">
+                    <h3><i data-lucide="wrench"></i> කෘෂිකාර්මික උපකරණ සහ තෙවන පාර්ශ්වීය රථවාහන ගණකය</h3>
+                    <p>උපකරණයේ වටිනාකම හෝ වාහන කාණ්ඩය තෝරා වාරිකය සොයාගන්න.</p>
+                </div>
+                <div class="calc-dual-grid">
+                    <div class="calc-input-fields">
+                        <div class="field-group">
+                            <label for="machinery-val">කෘෂි උපකරණයේ වටිනාකම (රු. 100,000 දක්වා):</label>
+                            <input type="number" id="machinery-val" min="1000" max="100000" value="25000" step="1000" class="form-input">
+                        </div>
+                    </div>
+                    <div class="calc-output-display green-output">
+                        <h4><i data-lucide="check-circle"></i> ගණනය කරන ලද උපකරණ වාරිකය</h4>
+                        <div class="output-row grand-total-row">
+                            <span>මුළු වාර්ෂික වාරිකය (+ රු. 25 ඔප්පු ගාස්තුව):</span>
+                            <strong id="res-machinery-total" class="gold-text">රු. 340/-</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crop Calculator Card -->
+            <div id="calc-crops-wrapper" class="calculator-container-box hidden">
+                <div class="calc-header-block green-header-block">
+                    <h3><i data-lucide="wheat"></i> විශේෂිත වගා රක්ෂණ ගණකය (බිත්තර වී, බිම්මල්, රබර්, කුරුඳු)</h3>
+                    <p>වගා වර්ගය සහ ප්‍රමාණය ඇතුළත් කර වාරිකය සහ වන්දි ගණනය කරන්න.</p>
+                </div>
+                <div class="calc-dual-grid">
+                    <div class="calc-input-fields">
+                        <div class="field-group">
+                            <label for="crop-type">තෝරාගන්නා වගාව:</label>
+                            <select id="crop-type" class="form-input">
+                                <option value="seedpaddy">බිත්තර වී නිෂ්පාදනය (අක්කර 1කට රු. 180k @ රු. 13,600)</option>
+                                <option value="mushroom">බිම්මල් වගාව (බෑගයකට රු. 100 @ 9%)</option>
+                                <option value="rubber">රබර් වගාව (සැලසුම 2 @ අවු. 3 පැළයකට රු. 700)</option>
+                            </select>
+                        </div>
+                        <div class="field-group">
+                            <label for="crop-units">ප්‍රමාණය (අක්කර / බෑග / ගස් ගණන):</label>
+                            <input type="number" id="crop-units" min="1" max="10000" value="2" class="form-input">
+                        </div>
+                    </div>
+                    <div class="calc-output-display green-output">
+                        <h4><i data-lucide="check-circle"></i> ගණනය කළ වගා වාරිකය</h4>
+                        <div class="output-row grand-total-row">
+                            <span>ගෙවිය යුතු වාරිකය:</span>
+                            <strong id="res-crop-total" class="gold-text">රු. 27,200/-</strong>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- TAB 5: DOWNLOADS & CONTACT -->
+        <!-- ==========================================================================
+             TAB 7: DOWNLOADS & CONTACT DIRECTORY
+             ========================================================================== -->
         <section id="tab-contact" class="tab-pane" role="tabpanel">
             <div class="page-title-banner">
                 <h2><i data-lucide="file-text"></i> ලේඛන සහ දිස්ත්‍රික් කාර්යාල නාමාවලිය</h2>
                 <p>කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලයේ නිල පෝරම සහ සම්බන්ධ කරගැනීමේ තොරතුරු.</p>
             </div>
 
-            <!-- Claim Forms List Grid -->
+            <!-- Official Forms Downloads Grid -->
             <div class="portal-section-box">
                 <div class="section-box-header">
                     <i data-lucide="folder-down" class="section-box-icon"></i>
-                    <h3>1. පශු රක්ෂණ හිමිකම් නිල පෝරම (Official Claim Forms)</h3>
+                    <h3>1. රක්ෂණ යෝජනා ක්‍රම නිල පෝරම (Official Claim Forms)</h3>
                 </div>
 
                 <div class="forms-quad-grid">
                     <div class="form-download-card">
-                        <div class="form-code-badge">LI-05</div>
-                        <h4>හිමිකම් අයදුම් පෝරමය</h4>
-                        <p>සතෙකු මියගිය විට හෝ අබලතාවයේදී වන්දි ඉල්ලුම් කිරීම සඳහා රක්ෂිතයා විසින් පිරවිය යුතු ප්‍රධාන පෝරමය.</p>
-                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('LI-05_Claim_Form.pdf')">
-                            <i data-lucide="download"></i> පෝරමය බාගත කරන්න
+                        <div class="form-code-badge">LI-05 / LI-09</div>
+                        <h4>පශු රක්ෂණ හිමිකම් පෝරම</h4>
+                        <p>පශු මරණ හා පශ්චාත් මරණ පරීක්ෂණ නිල වාර්තා පෝරම.</p>
+                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('LI-05_Livestock_Claim.pdf')">
+                            <i data-lucide="download"></i> බාගත කරන්න
                         </button>
                     </div>
 
                     <div class="form-download-card">
-                        <div class="form-code-badge">LI-06</div>
-                        <h4>සතා පිළිබඳ වාර්තා සටහන</h4>
-                        <p>සතාගේ සෞඛ්‍ය තත්වය, එන්නත් ලබාදීම් සහ දෛනික නඩත්තු වාර්තා සටහන් පොත.</p>
-                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('LI-06_Animal_Log.pdf')">
-                            <i data-lucide="download"></i> පෝරමය බාගත කරන්න
+                        <div class="form-code-badge">SW-01</div>
+                        <h4>සුවසෙත රෝහල් බිල්පත් පෝරමය</h4>
+                        <p>සුවසෙත රෝහල්ගතවීම් සහ අනතුරු වන්දි ඉල්ලුම්පත.</p>
+                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('SW-01_Suwasetha_Claim.pdf')">
+                            <i data-lucide="download"></i> බාගත කරන්න
                         </button>
                     </div>
 
                     <div class="form-download-card">
-                        <div class="form-code-badge">LI-09</div>
-                        <h4>පශ්චාත් මරණ පරීක්ෂණ වාර්තාව</h4>
-                        <p>පශු වෛද්‍යවරයා විසින් සතාගේ මරණයට හේතුව නිරීක්ෂණය කර සහතික කරන නිල වාර්තාව.</p>
-                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('LI-09_Post_Mortem.pdf')">
-                            <i data-lucide="download"></i> පෝරමය බාගත කරන්න
+                        <div class="form-code-badge">MR-02</div>
+                        <h4>බිම්මල් සහ වී වගා පෝරමය</h4>
+                        <p>බිම්මල් හා බිත්තර වී වගා හානි දැනුම්දීමේ නිල අයදුම්පත.</p>
+                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('MR-02_Crop_Claim.pdf')">
+                            <i data-lucide="download"></i> බාගත කරන්න
                         </button>
                     </div>
 
                     <div class="form-download-card">
-                        <div class="form-code-badge">LI-10</div>
-                        <h4>දිස්ත්‍රික් පරීක්ෂණ වාර්තාව</h4>
-                        <p>දිස්ත්‍රික් කෘෂි රක්ෂණ නිලධාරියා විසින් ක්ෂේත්‍ර පරීක්ෂාවෙන් පසු ඉදිරිපත් කරන නිල වාර්තාව.</p>
-                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('LI-10_District_Report.pdf')">
-                            <i data-lucide="download"></i> පෝරමය බාගත කරන්න
+                        <div class="form-code-badge">RB-01</div>
+                        <h4>රබර් & කුරුඳු වගා පෝරමය</h4>
+                        <p>රබර් වගාව සහ කුරුඳු තැලීම අනතුරු රක්ෂණ යෝජනා පත්‍රය.</p>
+                        <button class="btn btn-sm btn-card-outline" onclick="simulateDownload('RB-01_Rubber_Cinnamon.pdf')">
+                            <i data-lucide="download"></i> බාගත කරන්න
                         </button>
                     </div>
                 </div>
             </div>
 
-            <!-- District Offices & Hotline -->
+            <!-- District Offices & Hotline Directory -->
             <div class="portal-section-box">
                 <div class="section-box-header">
                     <i data-lucide="map-pin" class="section-box-icon"></i>
@@ -1054,7 +1305,11 @@
                             <span class="dist-badge">කුරුණෑගල: 037-2223120</span>
                             <span class="dist-badge">මහනුවර: 081-2224090</span>
                             <span class="dist-badge">අම්පාර: 063-2222340</span>
-                            <span class="dist-badge">හම්බන්තොට: 047-2220310</span>
+                            <span class="dist-badge">හම්බන්තොට: 047-2230479</span>
+                            <span class="dist-badge">කෑගල්ල: 035-2222150</span>
+                            <span class="dist-badge">රත්නපුර: 045-2222890</span>
+                            <span class="dist-badge">කළුතර: 034-2222310</span>
+                            <span class="dist-badge">ගාල්ල: 091-2234120</span>
                         </div>
                     </div>
                 </div>
@@ -1062,26 +1317,30 @@
         </section>
     </main>
 
-    <!-- Footer -->
+    <!-- Official Government Footer -->
     <footer class="portal-footer">
         <div class="container footer-grid">
             <div class="footer-info">
-                <h4>කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය</h4>
+                <div class="footer-logo-block">
+                    <img src="logo.png" alt="ලාංඡනය" class="footer-logo-img">
+                    <h4>කෘෂිකාර්මික හා ගොවිජන රක්ෂණ මණ්ඩලය</h4>
+                </div>
                 <p>ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජයේ කෘෂිකර්ම සහ පශු සම්පත් අමාත්‍යාංශය යටතේ පාලනය වන රාජ්‍ය ආයතනයකි.</p>
             </div>
             <div class="footer-nav">
                 <h5>ඉක්මන් සබැඳි</h5>
                 <ul>
                     <li><a href="#" onclick="switchTab('tab-pension')">ගොවි විශ්‍රාම වැටුප්</a></li>
-                    <li><a href="#" onclick="switchTab('tab-livestock')">පශු රක්ෂණ ආවරණ</a></li>
+                    <li><a href="#" onclick="switchTab('tab-livestock-health')">පශු & සුවසෙත</a></li>
+                    <li><a href="#" onclick="switchTab('tab-machinery-vehicle')">උපකරණ & වාහන</a></li>
+                    <li><a href="#" onclick="switchTab('tab-crops-special')">වගා රක්ෂණ 04</a></li>
                     <li><a href="#" onclick="switchTab('tab-calculators')">ගණක යන්ත්‍ර</a></li>
-                    <li><a href="#" onclick="switchTab('tab-contact')">නිල පෝරම</a></li>
                 </ul>
             </div>
             <div class="footer-contact">
                 <h5>තොරතුරු පියස</h5>
                 <span class="footer-phone">011-2384000</span>
-                <p>සෑම සතිපතා දිනකම පෙ.ව. 8:30 සිට ප.ව. 4:15 දක්වා</p>
+                <p>සෑම රාජ්‍ය සතිපතා දිනකම පෙ.ව. 8:30 සිට ප.ව. 4:15 දක්වා</p>
             </div>
         </div>
         <div class="footer-copyright">
